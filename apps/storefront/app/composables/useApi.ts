@@ -1,5 +1,5 @@
 export type {
-  BrandNav, BrandRef, Condition, Device, PartDetail, PartImage, PartListItem, PartPage, PartVariant,
+  BrandNav, BrandRef, Condition, Device, PartDetail, PartImage, PartListItem, PartPage, PopularRow, PartVariant,
 } from '../../shared/types/api'
 
 export const PAGE_SIZE = 24

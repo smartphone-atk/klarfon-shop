@@ -5,7 +5,7 @@
  * page opens for every visible product, without an offer when it is out of stock.
  */
 import type {
-  BrandNav, Device, PartDetail, PartImage, PartListItem, PartPage, PartVariant,
+  BrandNav, Device, PartDetail, PartImage, PartListItem, PartPage, PartVariant, PopularRow,
 } from '../../shared/types/api'
 import { type Condition, parseDescription, type ParsedDescription } from './description.ts'
 import { amountToCents } from './money.ts'
@@ -25,7 +25,13 @@ export interface WixProduct {
   media?: { main?: WixMedia, itemsInfo?: { items?: WixMedia[] } }
   _updatedDate?: Date | string | null
 }
-interface WixMedia { url?: string, altText?: string | null }
+interface WixMedia {
+  url?: string
+  // The SDK gives a wix:image://v1/<id>/<name>#originWidth=..&originHeight=.. URI,
+  // the REST API an object with a full URL.
+  image?: string | { url?: string, width?: number, height?: number } | null
+  altText?: string | null
+}
 
 // @wix/auto_sdk_categories_categories (Category).
 export interface WixCategory {
@@ -76,6 +82,25 @@ function variantFromName(name: string): string {
   return (name.split(/\s[–-]\s/)[1] ?? '').trim()
 }
 
+// Klarfon grade of the four display types sp-atk sells (own assessment), read from the
+// text after the dash where our labelled grade line is missing. Order matters.
+const DISPLAY_GRADES: [RegExp, number][] = [
+  [/pulled|original/i, 5], // ORG-Pulled
+  [/auto diagnostic/i, 4], // OEM Soft-OLED
+  [/soft.?oled/i, 4], // D.D Soft-OLED
+  [/incell/i, 3], // KBS Incell FHD
+]
+function gradeFromName(partType: string, variant: string): number | null {
+  if (partType !== 'display') return null
+  return DISPLAY_GRADES.find(([re]) => re.test(variant))?.[1] ?? null
+}
+// Newest model first: the highest model number, then Pro Max/Ultra > Pro/Plus > base.
+function modelRank(name: string): number {
+  const number = Math.max(0, ...(name.match(/\d+/g) ?? []).map(Number))
+  const tier = /pro max|ultra/i.test(name) ? 3 : /pro|plus|\+/i.test(name) ? 2 : /mini|lite|\bfe\b|\be\b/i.test(name) ? 0 : 1
+  return number * 10 + tier
+}
+
 const CONDITION_LABELS: Record<Condition, string> = {
   original: 'Original', refurbished: 'Refurbished', aftermarket: 'Nachbau',
 }
@@ -84,7 +109,7 @@ const RELATED_LIMIT = 4
 const SEARCH_MIN_LENGTH = 2
 const SEARCH_DEVICES = 10
 const SEARCH_PARTS = 24
-// Wix gives no image size here; square photos are the norm for parts.
+// Fallback when Wix gives no image size; square photos are the norm for parts.
 const IMAGE_EDGE = 800
 
 interface DeviceEntry extends Device { categoryId: string, key: string }
@@ -103,12 +128,16 @@ interface Entry {
   images: PartImage[]
 }
 
+const POPULAR_TYPES = ['display', 'back_cover', 'camera', 'charging_port', 'battery']
+const POPULAR_SIZE = 4
+
 export interface PartsQuery { brand?: string, device?: string, type?: string, page?: number }
 export interface Catalog {
   brands(): BrandNav[]
   device(brand: string, model: string): Device | null
   parts(query: PartsQuery): PartPage
   part(slug: string, extra: { ean?: string }): PartDetail | null
+  popular(): PopularRow[]
   search(q: string): { query: string, devices: Device[], parts: PartListItem[] }
   sitemap(): { parts: { slug: string, updated_at: string }[], brands: string[], devices: { brand: string, slug: string }[] }
   productId(slug: string): string | null
@@ -119,13 +148,35 @@ function byName<T extends { name: string }>(a: T, b: T) {
   return a.name.localeCompare(b.name, 'de')
 }
 
+const WIX_MEDIA = 'https://static.wixstatic.com/media/'
+
+function mediaImage(m: WixMedia): PartImage | null {
+  const alt = m.altText ?? ''
+  const image = m.image
+  if (typeof image === 'string') {
+    const found = /^wix:image:\/\/v1\/([^/#]+)/.exec(image)
+    if (!found) return null
+    const size = new URLSearchParams(image.split('#')[1] ?? '')
+    return {
+      url: WIX_MEDIA + found[1], alt,
+      width: Number(size.get('originWidth')) || IMAGE_EDGE,
+      height: Number(size.get('originHeight')) || IMAGE_EDGE,
+    }
+  }
+  if (image && typeof image.url === 'string' && image.url.startsWith('https://')) {
+    return { url: image.url, alt, width: image.width || IMAGE_EDGE, height: image.height || IMAGE_EDGE }
+  }
+  if (typeof m.url === 'string' && m.url.startsWith('https://')) {
+    return { url: m.url, alt, width: IMAGE_EDGE, height: IMAGE_EDGE }
+  }
+  return null
+}
+
 function images(product: WixProduct): PartImage[] {
   const items = product.media?.itemsInfo?.items?.length
     ? product.media.itemsInfo.items
     : product.media?.main ? [product.media.main] : []
-  return items
-    .filter((m): m is WixMedia & { url: string } => typeof m.url === 'string' && m.url.startsWith('https://'))
-    .map((m) => ({ url: m.url, alt: m.altText ?? '', width: IMAGE_EDGE, height: IMAGE_EDGE }))
+  return items.map(mediaImage).filter((i): i is PartImage => i !== null)
 }
 
 function price(product: WixProduct): number | null {
@@ -204,6 +255,7 @@ export function buildCatalog(products: WixProduct[], categories: WixCategory[]):
     const status = product.inventory?.availabilityStatus
     const parsed = parseDescription(product.plainDescription)
     parsed.condition ??= conditionFromName(title)
+    parsed.qualityGrade ??= gradeFromName(partType, variantFromName(title))
     entries.push({
       product,
       variantName: variantFromName(title),
@@ -329,6 +381,26 @@ export function buildCatalog(products: WixProduct[], categories: WixCategory[]):
         variants,
         related: related.map(listItem),
       }
+    },
+    popular() {
+      const rank = (e: Entry) => Math.max(0, ...e.devices.map((d) => modelRank(d.name)))
+      return POPULAR_TYPES.map((type) => {
+        let pool = sellable.filter((e) => e.partType === type)
+        // Displays: the iPhone types side by side, best grade first.
+        if (type === 'display') pool = pool.filter((e) => e.devices.some((d) => d.brand.slug === 'apple'))
+        pool = [...pool].sort((a, b) => rank(b) - rank(a) || a.title.localeCompare(b.title, 'de'))
+        // One part per variant first (newest model of each), then fill with the newest.
+        const seen = new Set<string>()
+        const picked = pool.filter((e) => {
+          const key = variantName(e)
+          if (seen.has(key)) return false
+          seen.add(key)
+          return true
+        }).slice(0, POPULAR_SIZE)
+        for (const e of pool) if (picked.length < POPULAR_SIZE && !picked.includes(e)) picked.push(e)
+        if (type === 'display') picked.sort((a, b) => (b.parsed.qualityGrade ?? 0) - (a.parsed.qualityGrade ?? 0))
+        return { type, items: picked.map(listItem) }
+      }).filter((row) => row.items.length)
     },
     search(raw) {
       const query = raw.trim().slice(0, 80)

@@ -7,7 +7,7 @@ const open = ref(false)
 const query = ref('')
 
 const links = computed(() => [
-  { to: '/', label: t('nav.parts') },
+  { to: '/#katalog', label: t('nav.parts') },
   { to: '/reparatur', label: t('nav.repair') },
   { to: '/qualitaetsbewertung', label: t('nav.quality') },
   { to: '/ueber-uns', label: t('nav.about') },

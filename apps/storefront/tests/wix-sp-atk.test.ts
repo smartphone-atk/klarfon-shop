@@ -102,3 +102,64 @@ test('without our API, legal and info pages get a placeholder and the rest is un
   assert.equal(placeholderResponse('/api/v1/widerruf/').status, 503)
   assert.equal(placeholderResponse('/api/v1/orders/KF-1/').status, 503)
 })
+
+test('product photos come from the Wix media image field', () => {
+  const a17 = fixture.categories.find((c) => c.name === 'Galaxy A17')!
+  const base = {
+    visible: true, actualPriceRange: { minValue: { amount: '19.90' } }, inventory: { availabilityStatus: 'IN_STOCK' },
+    directCategoriesInfo: { categories: [{ _id: a17._id! }] },
+  }
+  // SDK shape: image is a wix:image URI with the original size in the hash.
+  const sdk: WixProduct = {
+    ...base, _id: 'bild-sdk', slug: 'samsung-galaxy-a17-akku-bild-sdk', name: 'Samsung Galaxy A17 Akku – Bild SDK',
+    media: { itemsInfo: { items: [{
+      image: 'wix:image://v1/67bbeb_c8addb~mv2.webp/s-l1600.webp#originWidth=1600&originHeight=1066',
+      altText: 'Akku',
+    }] } },
+  }
+  // REST shape: image is an object with a full URL.
+  const rest: WixProduct = {
+    ...base, _id: 'bild-rest', slug: 'samsung-galaxy-a17-akku-bild-rest', name: 'Samsung Galaxy A17 Akku – Bild REST',
+    media: { itemsInfo: { items: [{
+      image: { url: 'https://static.wixstatic.com/media/67bbeb_aa~mv2.jpg', width: 1000, height: 1000 },
+    }] } },
+  }
+  const catalog = buildCatalog([...fixture.products, sdk, rest], fixture.categories)
+  assert.deepEqual(catalog.part(sdk.slug, {})!.images, [
+    { url: 'https://static.wixstatic.com/media/67bbeb_c8addb~mv2.webp', alt: 'Akku', width: 1600, height: 1066 },
+  ])
+  assert.deepEqual(catalog.part(rest.slug, {})!.images, [
+    { url: 'https://static.wixstatic.com/media/67bbeb_aa~mv2.jpg', alt: '', width: 1000, height: 1000 },
+  ])
+  const card = catalog.parts({ brand: 'samsung', device: 'galaxy-a17' }).results.find((p) => p.slug === sdk.slug)!
+  assert.equal(card.image!.url, 'https://static.wixstatic.com/media/67bbeb_c8addb~mv2.webp')
+})
+
+test('the four iPhone display types get a quality grade from their name', () => {
+  const grades = new Map<string, number>()
+  for (const p of fixture.products) {
+    if (!/Display/.test(p.name ?? '')) continue
+    const part = catalog.part(p.slug, {})
+    if (part?.offer) grades.set(part.variant_name, part.offer.quality_grade)
+  }
+  const gradeOf = (re: RegExp) => [...grades].filter(([name]) => re.test(name)).map(([, g]) => g)
+  assert.ok(gradeOf(/Pulled/).every((g) => g === 5))
+  assert.ok(gradeOf(/Auto Diagnostic/).every((g) => g === 4))
+  assert.ok(gradeOf(/^Soft OLED( ohne Rahmen)?$/).every((g) => g === 4))
+  assert.ok(gradeOf(/Incell/).every((g) => g === 3))
+  assert.ok(gradeOf(/./).length > 0)
+})
+
+test('popular rows: one row per part type, at most four parts, newest models first', () => {
+  const rows = catalog.popular()
+  assert.deepEqual(rows.map((r) => r.type).filter((t) => t === 'display').length, 1)
+  for (const row of rows) {
+    assert.ok(row.items.length > 0 && row.items.length <= 4)
+    for (const item of row.items) assert.equal(item.part_type, row.type)
+  }
+  const displays = rows.find((r) => r.type === 'display')!
+  // iPhone displays only, one per type, best grade first.
+  for (const item of displays.items) assert.match(item.title_de, /^iPhone/)
+  const grades = displays.items.map((i) => i.offer!.quality_grade)
+  assert.deepEqual(grades, [...grades].sort((a, b) => b - a))
+})

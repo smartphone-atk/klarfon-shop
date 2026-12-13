@@ -79,6 +79,7 @@ export async function handleWix(req: WixRequest, api: WixApi): Promise<WixRespon
       const part = catalog.part(match[1]!, { ean: variant?.ean ?? '' })
       return part ? ok(part) : notFound()
     }
+    if (path === '/api/v1/popular/') return ok((await api.catalog()).popular())
     if (path === '/api/v1/search/') return ok((await api.catalog()).search(text(req.query.q)))
     if (path === '/api/v1/sitemap/') return ok({ ...(await api.catalog()).sitemap(), legal: LEGAL_PAGES })
     if (path === '/api/v1/cart/') return cartState(api)

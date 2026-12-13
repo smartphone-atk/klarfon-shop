@@ -18,6 +18,9 @@ export interface PartListItem {
   image: PartImage | null
 }
 
+// One row of popular parts on the home page (Wix adapter: /api/v1/popular/).
+export interface PopularRow { type: string, items: PartListItem[] }
+
 export interface PartPage {
   count: number
   next: string | null
