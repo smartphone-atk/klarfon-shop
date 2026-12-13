@@ -1,0 +1,5 @@
+{% autoescape off %}Auftrag {{ order.number }}, Händler {{ f.merchant.name }}: {{ problem }}
+
+Der Auftrag wird nicht automatisch storniert oder erstattet. Bitte klären.
+{{ admin_url }}
+{% endautoescape %}

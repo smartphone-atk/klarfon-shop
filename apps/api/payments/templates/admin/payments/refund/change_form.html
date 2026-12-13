@@ -1,0 +1,5 @@
+{% extends "admin/change_form.html" %}
+{% block object-tools-items %}
+  {% if original.status == "manual_due" and perms.payments.add_refund %}<li><a href="{% url 'admin:payments_refund_manual' original.pk %}">Manuell erstattet</a></li>{% endif %}
+  {{ block.super }}
+{% endblock %}

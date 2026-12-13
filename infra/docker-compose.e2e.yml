@@ -1,0 +1,24 @@
+# End-to-end tests only (make e2e / CI). Adds a Stripe stand-in and test-only keys.
+# Usage: docker compose -f infra/docker-compose.yml -f infra/docker-compose.e2e.yml up
+services:
+  stripe-fake:
+    image: python:3.13-slim
+    command: ["python", "/e2e/stripe_fake.py"]
+    volumes:
+      - ../e2e/stripe_fake.py:/e2e/stripe_fake.py:ro
+    ports:
+      - "12111:12111"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:12111/_last')"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  api:
+    environment:
+      STRIPE_SECRET_KEY: sk_test_e2e_only
+      STRIPE_WEBHOOK_SECRET: whsec_e2e_only
+      STRIPE_API_BASE: http://stripe-fake:12111
+    depends_on:
+      stripe-fake:
+        condition: service_healthy

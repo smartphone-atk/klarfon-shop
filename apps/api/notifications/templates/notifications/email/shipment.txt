@@ -1,0 +1,13 @@
+{% autoescape off %}Ihre Sendung ist unterwegs
+
+Bestellung {{ order.number }} · Sendung {{ index }} von {{ count }}
+
+{% for item in items %}{{ item.qty }} x {{ item.title }}
+{% endfor %}
+Versanddienstleister: {{ f.carrier }}
+Sendungsnummer: {{ f.tracking_number }}
+
+Bestellung ansehen: {{ link }}
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

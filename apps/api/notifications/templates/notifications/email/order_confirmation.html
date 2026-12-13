@@ -1,0 +1,22 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<h1 style="font-size:22px;margin:0 0 12px;">Danke für Ihre Bestellung</h1>
+<p style="margin:0 0 12px;">Ihre Zahlung ist eingegangen. Bestellnummer: <strong>{{ order.number }}</strong></p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:12px 0;">
+  {% for line in lines %}
+  <tr>
+    <td style="padding:8px 0;border-bottom:1px solid #e5e5e5;">{{ line.qty }} × {{ line.title }}</td>
+    <td align="right" style="padding:8px 0;border-bottom:1px solid #e5e5e5;white-space:nowrap;">{{ line.total }}</td>
+  </tr>
+  {% endfor %}
+  <tr><td style="padding:6px 0;">Zwischensumme</td><td align="right" style="padding:6px 0;">{{ items_total }}</td></tr>
+  <tr><td style="padding:6px 0;">Versand</td><td align="right" style="padding:6px 0;">{{ shipping }}</td></tr>
+  <tr><td style="padding:6px 0;font-weight:700;">Gesamtsumme inkl. MwSt.</td><td align="right" style="padding:6px 0;font-weight:700;">{{ total }}</td></tr>
+</table>
+{% if address %}<p style="margin:12px 0 4px;font-weight:600;">Lieferadresse</p>
+<p style="margin:0;">{% for line in address %}{{ line }}<br>{% endfor %}</p>{% endif %}
+<p style="margin:16px 0 0;">Ihre Teile werden von unseren Partnerhändlern in Berlin versendet. Kommen sie in mehreren Paketen, erhalten Sie für jede Sendung eine eigene E-Mail mit Sendungsnummer.</p>
+{% include "notifications/email/_button.html" with href=link label="Bestellung ansehen" %}
+{% if invoice %}<p style="margin:0;">Ihre Rechnung {{ invoice.number }} finden Sie im Anhang.</p>{% else %}<p style="margin:0;">Ihre Rechnung senden wir Ihnen in Kürze.</p>{% endif %}
+{% include "notifications/email/_legal_texts.html" %}
+{% endblock %}

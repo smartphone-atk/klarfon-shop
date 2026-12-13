@@ -1,0 +1,3666 @@
+{
+ "_source": "sp-atk.de Wix store, read 2026-12-13 (IDs shortened); categories complete, products: iPhone 13 Pro, Galaxy S24 Ultra, iPhone 8",
+ "categories": [
+  {
+   "_id": "017593e9",
+   "name": "Lötbuchse",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "019f4379",
+   "name": "iPhone 13 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "02582aae",
+   "name": "Galaxy A16",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "0484f5ca",
+   "name": "Samsung",
+   "visible": true,
+   "parentCategory": {
+    "_id": "ad1e2a18"
+   }
+  },
+  {
+   "_id": "09959fa1",
+   "name": "Galaxy A11",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "0a85f8d1",
+   "name": "Galaxy S24",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "0a9d8e85",
+   "name": "Galaxy A20E",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "0b467abd",
+   "name": "Galaxy A04",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "0eb96a00",
+   "name": "Galaxy A04E",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "100bfff3",
+   "name": "iPhone 12 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "10de31ae",
+   "name": "Galaxy S21 FE",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "12e900e4",
+   "name": "iPhone Displays",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "141ee378",
+   "name": "iPhone 17 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "18a904ac",
+   "name": "Galaxy A320",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "192196a5",
+   "name": "iPhone 6",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "1bb5448b",
+   "name": "Galaxy S21 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "1c2fbb86",
+   "name": "Galaxy A71",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "1e410509",
+   "name": "Galaxy S10",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "1e893c34",
+   "name": "iPhone 6S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "200d1336",
+   "name": "Display  Service Pack",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8988315f"
+   }
+  },
+  {
+   "_id": "21104e95",
+   "name": "iPhone 17 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "215a1cfe",
+   "name": "iPhone 13",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "23f74fdf",
+   "name": "iPhone",
+   "visible": true,
+   "parentCategory": {
+    "_id": "76811f8b"
+   }
+  },
+  {
+   "_id": "25d35200",
+   "name": "iPhone 6 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "26fd48ba",
+   "name": "iPhone",
+   "visible": true,
+   "parentCategory": {
+    "_id": "ad1e2a18"
+   }
+  },
+  {
+   "_id": "280fec79",
+   "name": "Galaxy A24 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "2a25bd4e",
+   "name": "iPhone 15",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "2a29e411",
+   "name": "Galaxy A14 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "2a584e67",
+   "name": "Mit Rahmen",
+   "visible": true,
+   "parentCategory": {
+    "_id": "ade54102"
+   }
+  },
+  {
+   "_id": "2d7a102a",
+   "name": "Main Flex",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "2e7a4612",
+   "name": "Galaxy A52",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "2f811765",
+   "name": "Galaxy S20",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "30866254",
+   "name": "Galaxy A50S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "319d7190",
+   "name": "Galaxy S25 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "323826af",
+   "name": "iPhone 7 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "3240820e",
+   "name": "Galaxy NOTE 20 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "cc58c99e"
+   }
+  },
+  {
+   "_id": "328b35aa",
+   "name": "Galaxy A80",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "33f49e23",
+   "name": "Galaxy A72",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "34b6dfd9",
+   "name": "iPhone XR",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "36e79825",
+   "name": "Galaxy Note 20 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "cc58c99e"
+   }
+  },
+  {
+   "_id": "377a5ed3",
+   "name": "Soft OLED Auto Diagnostic",
+   "visible": true,
+   "parentCategory": {
+    "_id": "12e900e4"
+   }
+  },
+  {
+   "_id": "379a3fad",
+   "name": "Galaxy S22",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "3a1389d8",
+   "name": "Galaxy Z Flip 4 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bda8992f"
+   }
+  },
+  {
+   "_id": "3a305b1e",
+   "name": "Galaxy Note 8",
+   "visible": true,
+   "parentCategory": {
+    "_id": "cc58c99e"
+   }
+  },
+  {
+   "_id": "3b38fc78",
+   "name": "iPhone 16 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "3c4c890f",
+   "name": "iPhone 5S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "3d225174",
+   "name": "Galaxy A12S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "408f2393",
+   "name": "Galaxy A26 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "4190928e",
+   "name": "Galaxy S10 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "4278e4f6",
+   "name": "Galaxy A23 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "42f78add",
+   "name": "Galaxy A37",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "4326ecc1",
+   "name": "Galaxy A21S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "44e7b360",
+   "name": "Galaxy A54",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "44f94b97",
+   "name": "Galaxy A56",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "4588da95",
+   "name": "Galaxy A12",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "48629498",
+   "name": "iPhone 7",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "4c61afff",
+   "name": "Galaxy A32 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "4c6ed541",
+   "name": "Standard Kapazität Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bcf40190"
+   }
+  },
+  {
+   "_id": "4ca096da",
+   "name": "Galaxy S24 FE",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "4e44829c",
+   "name": "Ohne Rahmen",
+   "visible": true,
+   "parentCategory": {
+    "_id": "200d1336"
+   }
+  },
+  {
+   "_id": "4ed8cb8e",
+   "name": "Galaxy A22 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "4f4af299",
+   "name": "Galaxy Z Fold 3",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bda8992f"
+   }
+  },
+  {
+   "_id": "4f69318b",
+   "name": "Galaxy S23 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "509d799c",
+   "name": "Galaxy M02",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8034c97c"
+   }
+  },
+  {
+   "_id": "512f5043",
+   "name": "Galaxy A22 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "5191846c",
+   "name": "iPhone 15 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "53061a42",
+   "name": "Galaxy A20",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "540c5b8c",
+   "name": "iPhone SE 2020",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "542e0f2e",
+   "name": "Galaxy A16 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "5565dd20",
+   "name": "Galaxy A515",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "57688611",
+   "name": "Galaxy A25",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "5c52e2cd",
+   "name": "Galaxy A920",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "5e3723b6",
+   "name": "Galaxy A06",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "5e37d7c2",
+   "name": "iPhone 16e",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "5e72b48a",
+   "name": "iPhone XS Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "5e861e80",
+   "name": "Galaxy S10E",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "62265c9a",
+   "name": "Galaxy A520",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "62bb76b4",
+   "name": "Mit Rahmen",
+   "visible": true,
+   "parentCategory": {
+    "_id": "200d1336"
+   }
+  },
+  {
+   "_id": "65283483",
+   "name": "iPhone Ladebuchse Pulled",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "653a5c04",
+   "name": "Galaxy S20 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "6687d267",
+   "name": "Galaxy S23",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "66dc3bbf",
+   "name": "Galaxy A35",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "674964c5",
+   "name": "Galaxy A15 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "68675033",
+   "name": "Samsung Akkus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8988315f"
+   }
+  },
+  {
+   "_id": "6b989feb",
+   "name": "Standard Kapazität Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "68675033"
+   }
+  },
+  {
+   "_id": "6cfd6f37",
+   "name": "Galaxy S10 Lite",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "6dbf8d45",
+   "name": "Galaxy Z Flip 5",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bda8992f"
+   }
+  },
+  {
+   "_id": "701425b3",
+   "name": "iPhone 14 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "71244a6b",
+   "name": "Soft OLED",
+   "visible": true,
+   "parentCategory": {
+    "_id": "12e900e4"
+   }
+  },
+  {
+   "_id": "71ec26da",
+   "name": "iPhone 12",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "7250e53b",
+   "name": "iPhone Backcover",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "726265bc",
+   "name": "Mit Linse & Magnet",
+   "visible": true,
+   "parentCategory": {
+    "_id": "7250e53b"
+   }
+  },
+  {
+   "_id": "7410948c",
+   "name": "All Products",
+   "visible": true
+  },
+  {
+   "_id": "7617981b",
+   "name": "Galaxy A55",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "76241b44",
+   "name": "iPhone 15 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "76811f8b",
+   "name": "Ersatzteile nach Typ",
+   "visible": true,
+   "parentCategory": {
+    "_id": "7410948c"
+   }
+  },
+  {
+   "_id": "7696bb50",
+   "name": "iPhone 11 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "792cbc8f",
+   "name": "Galaxy S24 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "7a0af2ca",
+   "name": "Galaxy A13",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "7b80a1a4",
+   "name": "iPhone 16",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "7cb211e4",
+   "name": "iPhone 15 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "7cd1bc01",
+   "name": "iPhone Rückkamera",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "7e1cf4bf",
+   "name": "Galaxy A30",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "7e5c8fb7",
+   "name": "Galaxy A720",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "7f756004",
+   "name": "iPhone 13 Mini",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "7f9d9820",
+   "name": "Galaxy M04",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8034c97c"
+   }
+  },
+  {
+   "_id": "8034c97c",
+   "name": "Weitere Modelle",
+   "visible": true,
+   "parentCategory": {
+    "_id": "0484f5ca"
+   }
+  },
+  {
+   "_id": "8092dd2d",
+   "name": "iPhone 14 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "81e2fb41",
+   "name": "iPhone 13 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "81e91b9a",
+   "name": "Galaxy A34 5G/A54 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "822cee43",
+   "name": "Galaxy A21",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "83572b0b",
+   "name": "Galaxy A02",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "84778b44",
+   "name": "iPhone 11 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "8588191d",
+   "name": "Galaxy A25 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "87a52b0d",
+   "name": "Galaxy A56 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "87e445d8",
+   "name": "Galaxy A05",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "891df839",
+   "name": "Galaxy A55 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "893f0955",
+   "name": "Galaxy A57",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "89874be7",
+   "name": "iPhone 16 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "8988315f",
+   "name": "Samsung",
+   "visible": true,
+   "parentCategory": {
+    "_id": "76811f8b"
+   }
+  },
+  {
+   "_id": "8bb1af03",
+   "name": "Galaxy A15",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "8bcb3b1c",
+   "name": "Frontkamera",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "8bf084e8",
+   "name": "iPhone Frontkamera",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "8ce8dff6",
+   "name": "Galaxy A16 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "8e817e8f",
+   "name": "Galaxy A920F",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "903bd605",
+   "name": "Galaxy A73",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "90949580",
+   "name": "Samsung Ersatzteile",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8988315f"
+   }
+  },
+  {
+   "_id": "9123a86b",
+   "name": "Galaxy A41",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "9172a91b",
+   "name": "Galaxy S21",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "949b0bcc",
+   "name": "iPhone 8 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "96b9c329",
+   "name": "Standard Kapazität",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bcf40190"
+   }
+  },
+  {
+   "_id": "971ae3dc",
+   "name": "Galaxy A10S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "985d8b0c",
+   "name": "Galaxy A73 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "9bf8de22",
+   "name": "iPhone 16 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "9edbe31d",
+   "name": "Galaxy S22 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "a2b148d9",
+   "name": "iPhone XS",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "a2ba8408",
+   "name": "Galaxy A23 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "a48510b6",
+   "name": "Galaxy A07 4G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "a65707af",
+   "name": "iPhone 6S Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "a71d213a",
+   "name": "Galaxy S25 FE",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "a7de22b7",
+   "name": "Display LCD Flex",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "a86c83ff",
+   "name": "iPhone X",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "a876f342",
+   "name": "Galaxy A14 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "abe69798",
+   "name": "Samsung Backcover",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8988315f"
+   }
+  },
+  {
+   "_id": "acefc43e",
+   "name": "Auto Diagnostic",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bcf40190"
+   }
+  },
+  {
+   "_id": "ad1e2a18",
+   "name": "Ersatzteile nach Gerät",
+   "visible": true,
+   "parentCategory": {
+    "_id": "7410948c"
+   }
+  },
+  {
+   "_id": "ade54102",
+   "name": "Display Soft OLED",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8988315f"
+   }
+  },
+  {
+   "_id": "b059d33b",
+   "name": "iPhone 5S/5C",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "b10d482c",
+   "name": "Standard Kapazität",
+   "visible": true,
+   "parentCategory": {
+    "_id": "68675033"
+   }
+  },
+  {
+   "_id": "b186b6ed",
+   "name": "Galaxy S23 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "b2f3015c",
+   "name": "Galaxy 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8034c97c"
+   }
+  },
+  {
+   "_id": "b30c5b53",
+   "name": "Ohne Rahmen",
+   "visible": true,
+   "parentCategory": {
+    "_id": "ade54102"
+   }
+  },
+  {
+   "_id": "b4648bdd",
+   "name": "Galaxy A13 5G / M13 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "b691a482",
+   "name": "Galaxy A30S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "b8b1728d",
+   "name": "Galaxy M22",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8034c97c"
+   }
+  },
+  {
+   "_id": "b8b59402",
+   "name": "Galaxy A90",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "ba18627c",
+   "name": "Galaxy A70",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "bcac244a",
+   "name": "Galaxy S26 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "bcf40190",
+   "name": "iPhone Akkus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "23f74fdf"
+   }
+  },
+  {
+   "_id": "bda8992f",
+   "name": "Z-Serie",
+   "visible": true,
+   "parentCategory": {
+    "_id": "0484f5ca"
+   }
+  },
+  {
+   "_id": "bdd0359e",
+   "name": "Hauptkamera Set",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "bfdd5f99",
+   "name": "S-Serie",
+   "visible": true,
+   "parentCategory": {
+    "_id": "0484f5ca"
+   }
+  },
+  {
+   "_id": "c0ee5ba7",
+   "name": "Galaxy A50",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c2814402",
+   "name": "Galaxy A36 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c32ec9b9",
+   "name": "Galaxy NOTE 10 PLUS",
+   "visible": true,
+   "parentCategory": {
+    "_id": "cc58c99e"
+   }
+  },
+  {
+   "_id": "c393ff8b",
+   "name": "Galaxy A04S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c3f726b7",
+   "name": "Galaxy A71 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c494d077",
+   "name": "Galaxy A40S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c5136297",
+   "name": "Galaxy S22 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "c5d0e554",
+   "name": "Galaxy A51 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "c60c7469",
+   "name": "iPhone 11",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "c77ac9c5",
+   "name": "Pulled Display",
+   "visible": true,
+   "parentCategory": {
+    "_id": "12e900e4"
+   }
+  },
+  {
+   "_id": "cbe69c36",
+   "name": "Galaxy A5 2017/A520",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "cc58c99e",
+   "name": "Note-Serie",
+   "visible": true,
+   "parentCategory": {
+    "_id": "0484f5ca"
+   }
+  },
+  {
+   "_id": "cc5f0afb",
+   "name": "Galaxy Note 20",
+   "visible": true,
+   "parentCategory": {
+    "_id": "cc58c99e"
+   }
+  },
+  {
+   "_id": "ce217e22",
+   "name": "Galaxy A23",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "ce8655ce",
+   "name": "iPhone SE 2022",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "cfabf8ad",
+   "name": "Galaxy A22",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "d02aa884",
+   "name": "Galaxy S20 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "d2b35e6a",
+   "name": "iPhone 12 Mini",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "d3b17624",
+   "name": "Galaxy A31",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "d435ae62",
+   "name": "iPhone 14 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "d887ed4e",
+   "name": "Galaxy A01",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "d8bfed13",
+   "name": "iPhone 17e",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "dbb28059",
+   "name": "Mit Linse & Magnet & Flex (NFC)",
+   "visible": true,
+   "parentCategory": {
+    "_id": "7250e53b"
+   }
+  },
+  {
+   "_id": "dd32191e",
+   "name": "iPhone 8",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "de20947c",
+   "name": "Galaxy A34",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "de4cae87",
+   "name": "Signal Antenne Flex",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "de715b07",
+   "name": "iPhone 17 Air",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "deaf5961",
+   "name": "Galaxy M13",
+   "visible": true,
+   "parentCategory": {
+    "_id": "8034c97c"
+   }
+  },
+  {
+   "_id": "e071e8f9",
+   "name": "Galaxy A42",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e08febac",
+   "name": "Hohe Kapazität",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bcf40190"
+   }
+  },
+  {
+   "_id": "e105cf60",
+   "name": "Galaxy A05S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e174d341",
+   "name": "Galaxy S25 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "e296094b",
+   "name": "Galaxy A750",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e32d9e39",
+   "name": "Galaxy S25",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "e3db7aaf",
+   "name": "Galaxy A40",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e456d6b3",
+   "name": "Galaxy S20 FE",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "e46b256b",
+   "name": "Galaxy S22 Ultra",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "e4c2984b",
+   "name": "Galaxy A51",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e574b6a1",
+   "name": "Galaxy A60",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "e8e3b169",
+   "name": "A-Serie",
+   "visible": true,
+   "parentCategory": {
+    "_id": "0484f5ca"
+   }
+  },
+  {
+   "_id": "e93b9e10",
+   "name": "Galaxy A20S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "ea9f7fc8",
+   "name": "Galaxy S24 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "ebddb68d",
+   "name": "iPhone 17",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "ec77e715",
+   "name": "Galaxy A54 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "ecb73be3",
+   "name": "Galaxy S21 Plus",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "f1e1c20f",
+   "name": "Galaxy S23 FE",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "f266b7dd",
+   "name": "Galaxy S24 FE 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "bfdd5f99"
+   }
+  },
+  {
+   "_id": "f4e4fada",
+   "name": "Galaxy A24",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "f56f9f4b",
+   "name": "iPhone 12/12 Pro",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "f7428f35",
+   "name": "Galaxy A17",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "f778bcff",
+   "name": "Galaxy A53",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "f82b87fd",
+   "name": "iPhone 14",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "f9f5959c",
+   "name": "Galaxy A32 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "fa0ebaad",
+   "name": "Galaxy A33 5G",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "fa423eee",
+   "name": "iPhone 12 Pro Max",
+   "visible": true,
+   "parentCategory": {
+    "_id": "26fd48ba"
+   }
+  },
+  {
+   "_id": "fa4d60fd",
+   "name": "Galaxy A52S",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "fb8aa633",
+   "name": "Galaxy A10",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "fc61c556",
+   "name": "Galaxy A32",
+   "visible": true,
+   "parentCategory": {
+    "_id": "e8e3b169"
+   }
+  },
+  {
+   "_id": "fc6d9dc7",
+   "name": "Ladebuchse",
+   "visible": true,
+   "parentCategory": {
+    "_id": "90949580"
+   }
+  },
+  {
+   "_id": "fea27b56",
+   "name": "Ohne",
+   "visible": true,
+   "parentCategory": {
+    "_id": "7250e53b"
+   }
+  },
+  {
+   "_id": "ff0b7ab2",
+   "name": "Incell",
+   "visible": true,
+   "parentCategory": {
+    "_id": "12e900e4"
+   }
+  }
+ ],
+ "products": [
+  {
+   "_id": "1c007bc4",
+   "slug": "iphone-15-pro-tpu-huelle-transparent",
+   "name": "Transparent iPhone 15 Pro TPU (flexibel) Hülle - Transparent",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Produktvorteile</span></p><ul><li><p>Glasklar: Das Original-Design deines iPhone 15 Pro bleibt sichtbar.</p></li><li><p>Flexibles TPU federt Stöße und Stürze aus dem Alltag ab.</p></li><li><p>Tasten, Kameras und Ladeanschluss bleiben frei bedienbar.</p></li><li><p>Hinweis: Das Display wird nicht abgedeckt – wir empfehlen zusätzlich ein Panzerglas für dein iPhone 15 Pro.</p></li></ul><p><span style=\"font-weight: 700\">Artikelbeschreibung</span></p><p>Mit dieser transparenten Hülle bekommt dein Apple iPhone 15 Pro einen schlanken Rundumschutz für Rückseite und Seiten, ohne dass du auf die Optik deines Handys verzichten musst. Das weiche, flexible TPU-Material d",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "12.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "da31d2e7"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "2799d209",
+   "slug": "iphone-17-pro-max-display-soft-oled-auto-diagnostic",
+   "name": "iPhone 17 Pro Max Display – Soft OLED Auto Diagnostic",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Max Display – Soft OLED Auto Diagnostic</span> – Bring dein iPhone 17 Pro Max mit diesem Ersatzteil zurück in Bestform.</p><p>Soft-OLED-Display mit Auto-Diagnose für iPhone 17 Pro Max. Technisch identisch zur Standardversion – OLED-Panel mit kräftigem Schwarz, hohem Kontrast – zusätzlich unterstützt es die Display-Diagnose von iOS. </p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro Max</h3><ul><li><p>Gesprungenes oder gesplittertes Glas</p></li><li><p>Schwarze Flecken, Streifen oder Farbfehler</p></li><li><p>Touchscreen reagiert nicht oder nur teilweise</p></li><li><p>Bild bleibt dunkel, obwohl das Gerät läuft</p></li></ul><h3>Kompati",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "134.37"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "377a5ed3"
+     },
+     {
+      "_id": "141ee378"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "63973058",
+   "slug": "iphone-17-pro-max-display-soft-oled",
+   "name": "iPhone 17 Pro Max Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 17 Pro Max. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 17 Pro Max.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 17 Pro Max</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an d",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "103.36"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "141ee378"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "61c61e5d",
+   "slug": "iphone-17-pro-display-soft-oled-auto-diagnostic",
+   "name": "iPhone 17 Pro Display – Soft OLED Auto Diagnostic",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Display – Soft OLED Auto Diagnostic</span> – Das passende Ersatzteil, wenn dein iPhone 17 Pro wieder zuverlässig funktionieren soll.</p><p>Soft-OLED-Display mit Auto-Diagnose für iPhone 17 Pro. Technisch identisch zur Standardversion – OLED-Panel mit kräftigem Schwarz, hohem Kontrast – zusätzlich unterstützt es die Display-Diagnose von iOS. </p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro</h3><ul><li><p>Gesprungenes oder gesplittertes Glas</p></li><li><p>Schwarze Flecken, Streifen oder Farbfehler</p></li><li><p>Touchscreen reagiert nicht oder nur teilweise</p></li><li><p>Bild bleibt dunkel, obwohl das Gerät läuft</p></li></ul><h3>Ko",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "130.25"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "377a5ed3"
+     },
+     {
+      "_id": "21104e95"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "4c572ca9",
+   "slug": "iphone-17-pro-display-soft-oled",
+   "name": "iPhone 17 Pro Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 17 Pro. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 17 Pro.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 17 Pro</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenall",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "100.19"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "21104e95"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "c88261d8",
+   "slug": "iphone-17-air-display-soft-oled",
+   "name": "iPhone 17 Air Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 17 Air. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 17 Air.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 17 Air</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenall",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "102.37"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "de715b07"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "ea03e1f0",
+   "slug": "iphone-17e-display-pulled-display",
+   "name": "iPhone 17e Display – Pulled Display",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17e Display – Pulled Display</span> – Das passende Ersatzteil, wenn dein iPhone 17e wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Originalteil (Pulled):</span> Dieses Ersatzteil stammt aus einem gebrauchten iPhone 17e, wurde fachgerecht ausgebaut und vor dem Versand auf Funktion geprüft.</p><p><span style=\"font-weight: 700\">Zustand: gebraucht.</span> Es handelt sich um ein ausgebautes Originalteil, das vor dem Versand auf Funktion geprüft wird. Leichte äußere Gebrauchsspuren sind möglich und haben keinen Einfluss auf die Funktion.</p><p>Ausgebautes Display (Pulled) für iPhone 17e. Originalteil aus einem gebrauchten iPhone",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "261.96"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "d8bfed13"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "c77ac9c5"
+     }
+    ]
+   },
+   "brand": {
+    "name": "spatk"
+   }
+  },
+  {
+   "_id": "e34d889c",
+   "slug": "iphone-17e-display-soft-oled",
+   "name": "iPhone 17e Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 17e. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 17e.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 17e</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenallee 76 in ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "82.76"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "d8bfed13"
+     },
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "2ed9e441",
+   "slug": "iphone-16-pro-max-display-soft-oled-auto-diagnostic",
+   "name": "iPhone 16 Pro Max Display – Soft OLED Auto Diagnostic",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 16 Pro Max Display – Soft OLED Auto Diagnostic</span> – Bring dein iPhone 16 Pro Max mit diesem Ersatzteil zurück in Bestform.</p><p>Soft-OLED-Display mit Auto-Diagnose für iPhone 16 Pro Max. Technisch identisch zur Standardversion – OLED-Panel mit kräftigem Schwarz, hohem Kontrast – zusätzlich unterstützt es die Display-Diagnose von iOS. </p><h3>Typische Anzeichen für einen Defekt am iPhone 16 Pro Max</h3><ul><li><p>Gesprungenes oder gesplittertes Glas</p></li><li><p>Schwarze Flecken, Streifen oder Farbfehler</p></li><li><p>Touchscreen reagiert nicht oder nur teilweise</p></li><li><p>Bild bleibt dunkel, obwohl das Gerät läuft</p></li></ul><h3>Kompati",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "113.15"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "377a5ed3"
+     },
+     {
+      "_id": "89874be7"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "a1700b04",
+   "slug": "iphone-16-pro-display-soft-oled-auto-diagnostic",
+   "name": "iPhone 16 Pro Display – Soft OLED Auto Diagnostic",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 16 Pro Display – Soft OLED Auto Diagnostic</span> – Bring dein iPhone 16 Pro mit diesem Ersatzteil zurück in Bestform.</p><p>Soft-OLED-Display mit Auto-Diagnose für iPhone 16 Pro. Technisch identisch zur Standardversion – OLED-Panel mit kräftigem Schwarz, hohem Kontrast – zusätzlich unterstützt es die Display-Diagnose von iOS. </p><h3>Typische Anzeichen für einen Defekt am iPhone 16 Pro</h3><ul><li><p>Gesprungenes oder gesplittertes Glas</p></li><li><p>Schwarze Flecken, Streifen oder Farbfehler</p></li><li><p>Touchscreen reagiert nicht oder nur teilweise</p></li><li><p>Bild bleibt dunkel, obwohl das Gerät läuft</p></li></ul><h3>Kompatibilität</h3><p>D",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "110.44"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "377a5ed3"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "9bf8de22"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "5348981e",
+   "slug": "iphone-13-mini-display-soft-oled",
+   "name": "iPhone 13 Mini Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 13 Mini. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 13 Mini.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 13 Mini</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnen",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "54.92"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "7f756004"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "fe627bbf",
+   "slug": "iphone-12-mini-display-soft-oled",
+   "name": "iPhone 12 Mini Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 12 Mini. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 12 Mini.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 12 Mini</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnen",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "55.69"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "d2b35e6a"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "7404244a",
+   "slug": "iphone-12-pro-display-pulled-display",
+   "name": "iPhone 12 Pro Display – Pulled Display",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 12 Pro Display – Pulled Display</span> – Das passende Ersatzteil, wenn dein iPhone 12 Pro wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Originalteil (Pulled):</span> Dieses Ersatzteil stammt aus einem gebrauchten iPhone 12 Pro, wurde fachgerecht ausgebaut und vor dem Versand auf Funktion geprüft.</p><p><span style=\"font-weight: 700\">Zustand: gebraucht.</span> Es handelt sich um ein ausgebautes Originalteil, das vor dem Versand auf Funktion geprüft wird. Leichte äußere Gebrauchsspuren sind möglich und haben keinen Einfluss auf die Funktion.</p><p>Ausgebautes Display (Pulled) für iPhone 12 Pro. Originalteil aus einem gebrau",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "77.87"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "100bfff3"
+     },
+     {
+      "_id": "c77ac9c5"
+     }
+    ]
+   },
+   "brand": {
+    "name": "spatk"
+   }
+  },
+  {
+   "_id": "b29513fc",
+   "slug": "iphone-12-pro-display-soft-oled",
+   "name": "iPhone 12 Pro Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 12 Pro. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 12 Pro.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 12 Pro</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenall",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "50.63"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "100bfff3"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "18f35892",
+   "slug": "iphone-12-pro-display-incell",
+   "name": "iPhone 12 Pro Display – Incell",
+   "visible": true,
+   "plainDescription": "<p>Incell-Display (FullHD) für iPhone 12 Pro. Beim Incell-Verfahren sind Touchsensor und LCD-Panel zu einer Einheit verbaut – das macht die Einheit flacher und stabiler gegen Bruch. Die Touch-Reaktion entspricht dem Original, Farbdarstellung und Kontrast liegen unter OLED, dafür ist dies die preisgünstigste Variante. Mit wechselbarem IC.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Incell LCD (KBS)</p></li><li><p>Integrierter Touch, zuverlässige Funktion im Alltag</p></li><li><p>Preiswerte Alternative zum Original</p></li><li><p>Kompatibel mit: iPhone 12 Pro</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werk",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "21.94"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "100bfff3"
+     },
+     {
+      "_id": "ff0b7ab2"
+     }
+    ]
+   },
+   "brand": {
+    "name": "KBS"
+   }
+  },
+  {
+   "_id": "a9b6c638",
+   "slug": "iphone-11-pro-max-display-soft-oled",
+   "name": "iPhone 11 Pro Max Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 11 Pro Max. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 11 Pro Max.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 11 Pro Max</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an d",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "54.46"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7696bb50"
+     },
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "4724e252",
+   "slug": "iphone-11-pro-display-soft-oled",
+   "name": "iPhone 11 Pro Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 11 Pro. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 11 Pro.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 11 Pro</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenall",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "50.1"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "84778b44"
+     },
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "347d998d",
+   "slug": "iphone-xs-max-display-soft-oled",
+   "name": "iPhone XS Max Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone XS Max. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone XS Max.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone XS Max</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenall",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "33.97"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "5e72b48a"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "dbceb245",
+   "slug": "iphone-xs-display-soft-oled",
+   "name": "iPhone XS Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone XS. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone XS.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone XS</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenallee 76 in Ber",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "28.31"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "a2b148d9"
+     },
+     {
+      "_id": "71244a6b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "ad26c706",
+   "slug": "iphone-x-display-soft-oled",
+   "name": "iPhone X Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone X. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone X.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone X</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenallee 76 in Berlin",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "28.31"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "a86c83ff"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "6c352a27",
+   "slug": "iphone-17-display-soft-oled",
+   "name": "iPhone 17 Display – Soft OLED",
+   "visible": true,
+   "plainDescription": "<p>Soft-OLED-Display für iPhone 17. Flexibler OLED-Träger – dünner und unempfindlicher gegen Druck an den Rändern. OLED liefert kräftiges Schwarz, hohen Kontrast und kräftige Farben, da jedes Pixel einzeln leuchtet. Ausgelegt für das iPhone 17.</p><h3>Technische Merkmale</h3><ul><li><p>Displaytyp: Soft OLED (D.D)</p></li><li><p>Kräftiges Schwarz, kräftige Farben und hoher Kontrast</p></li><li><p>Flexibles Panel</p></li><li><p>Kompatibel mit: iPhone 17</p></li></ul><h3>Versand und Service</h3><p>Wir versenden aus Berlin mit DHL – innerhalb Deutschlands in der Regel in 2–3 Werktagen, ab 50 € versandkostenfrei. Auf Wunsch bauen wir das Display direkt in unserem Shop an der Sonnenallee 76 in Ber",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "91.48"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "71244a6b"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "ebddb68d"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "27c5722a",
+   "slug": "iphone-12-display-pulled-display",
+   "name": "iPhone 12 Display – Pulled Display",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 12 Display – Pulled Display</span> – Das passende Ersatzteil, wenn dein iPhone 12 wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Originalteil (Pulled):</span> Dieses Ersatzteil stammt aus einem gebrauchten iPhone 12, wurde fachgerecht ausgebaut und vor dem Versand auf Funktion geprüft.</p><p><span style=\"font-weight: 700\">Zustand: gebraucht.</span> Es handelt sich um ein ausgebautes Originalteil, das vor dem Versand auf Funktion geprüft wird. Leichte äußere Gebrauchsspuren sind möglich und haben keinen Einfluss auf die Funktion.</p><p>Ausgebautes Display (Pulled) für iPhone 12. Originalteil aus einem gebrauchten iPhone 12.",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "77.87"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "c77ac9c5"
+     },
+     {
+      "_id": "71ec26da"
+     }
+    ]
+   },
+   "brand": {
+    "name": "spatk"
+   }
+  },
+  {
+   "_id": "df87f2b5",
+   "slug": "iphone-13-pro-max-backcover-ohne",
+   "name": "iPhone 13 Pro Max Backcover – Ohne",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 13 Pro Max Backcover – Ohne</span> – Das passende Ersatzteil, wenn dein iPhone 13 Pro Max wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas (Big Hole, ohne Linse und Magnet) für iPhone 13 Pro Max. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 13 Pro Max</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 13 Pro Max bestimmt. Prüfe dein genaues ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "20.38"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "81e2fb41"
+     },
+     {
+      "_id": "fea27b56"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "0ab2433e",
+   "slug": "iphone-17-pro-max-backcover-mit-linse-magnet",
+   "name": "iPhone 17 Pro Max Backcover – Mit Linse & Magnet",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Max Backcover – Mit Linse &amp; Magnet</span> – Das passende Ersatzteil, wenn dein iPhone 17 Pro Max wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Metallplatte für iPhone 17 Pro Max. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro Max</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 17 P",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "32.6"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "141ee378"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "726265bc"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "da80e57e",
+   "slug": "iphone-17-pro-backcover-mit-linse-magnet",
+   "name": "iPhone 17 Pro Backcover – Mit Linse & Magnet",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Backcover – Mit Linse &amp; Magnet</span> – Das passende Ersatzteil, wenn dein iPhone 17 Pro wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Metallplatte für iPhone 17 Pro. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 17 Pro bestimmt. Prü",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "30.58"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "21104e95"
+     },
+     {
+      "_id": "726265bc"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "bf808851",
+   "slug": "iphone-16e-backcover-mit-linse-magnet",
+   "name": "iPhone 16e Backcover – Mit Linse & Magnet",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 16e Backcover – Mit Linse &amp; Magnet</span> – Das passende Ersatzteil, wenn dein iPhone 16e wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Metallplatte für iPhone 16e. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 16e</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 16e bestimmt. Prüfe dein genaues",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "34.64"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "726265bc"
+     },
+     {
+      "_id": "5e37d7c2"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "76c1b04a",
+   "slug": "iphone-16-pro-max-backcover-mit-linse-magnet",
+   "name": "iPhone 16 Pro Max Backcover – Mit Linse & Magnet",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 16 Pro Max Backcover – Mit Linse &amp; Magnet</span> – Das passende Ersatzteil, wenn dein iPhone 16 Pro Max wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Metallplatte für iPhone 16 Pro Max. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 16 Pro Max</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 16 P",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "44.84"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "89874be7"
+     },
+     {
+      "_id": "726265bc"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "69ae58aa",
+   "slug": "iphone-16e-backcover-mit-linse-magnet-flex-nfc",
+   "name": "iPhone 16e Backcover – Mit Linse & Magnet & Flex (NFC)",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 16e Backcover – Mit Linse &amp; Magnet &amp; Flex (NFC)</span> – Das passende Ersatzteil, wenn dein iPhone 16e wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Flex (NFC) für iPhone 16e. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 16e</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 16e bestimmt. Prü",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "54.37"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "5e37d7c2"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "dbb28059"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "d7d9adc4",
+   "slug": "iphone-17-pro-max-backcover-mit-linse-magnet-flex-nfc",
+   "name": "iPhone 17 Pro Max Backcover – Mit Linse & Magnet & Flex (NFC)",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Max Backcover – Mit Linse &amp; Magnet &amp; Flex (NFC)</span> – Ersatzteil für dein iPhone 17 Pro Max – geprüft und direkt aus Berlin verfügbar.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Flex (NFC) für iPhone 17 Pro Max. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro Max</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.48"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "141ee378"
+     },
+     {
+      "_id": "dbb28059"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "17b373c1",
+   "slug": "iphone-17-pro-backcover-mit-linse-magnet-flex-nfc",
+   "name": "iPhone 17 Pro Backcover – Mit Linse & Magnet & Flex (NFC)",
+   "visible": true,
+   "plainDescription": "<p><span style=\"font-weight: 700\">iPhone 17 Pro Backcover – Mit Linse &amp; Magnet &amp; Flex (NFC)</span> – Das passende Ersatzteil, wenn dein iPhone 17 Pro wieder zuverlässig funktionieren soll.</p><p>Backcover-Glas mit Rahmen, Linse, Magnet und Wireless-Flex (NFC) für iPhone 17 Pro. Ersatzteil für den Austausch der Rückseite.</p><h3>Typische Anzeichen für einen Defekt am iPhone 17 Pro</h3><ul><li><p>Rückglas gesprungen oder gesplittert</p></li><li><p>Tiefe Kratzer auf der Rückseite</p></li><li><p>Splitter am Kamerabereich</p></li><li><p>Kabelloses Laden funktioniert nach einem Sturz nicht mehr</p></li></ul><h3>Kompatibilität</h3><p>Dieses Ersatzteil ist ausschließlich für das iPhone 17 Pr",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.48"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "21104e95"
+     },
+     {
+      "_id": "dbb28059"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "Horizon"
+   }
+  },
+  {
+   "_id": "314ca85e",
+   "slug": "samsung-galaxy-s24-fe-hauptkamera-set-rückkamera-oem-qualität",
+   "name": "Samsung Galaxy S24 FE Hauptkamera Set – Rückkamera (OEM-Qualität)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S24 FE Hauptkamera Set</span> – Bring dein Samsung Galaxy S24 FE mit diesem Ersatzteil zurück in Bestform.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues Ersatzteil in OEM-Qualität.</p><p>Hauptkamera Set – scharfe Fotos wie gewohnt, komplett als Set für den direkten Austausch.</p><h3>Produktbeschreibung</h3><p>Dieses Hauptkamera-Set ersetzt die defekte Rückkamera Ihres Samsung-Geräts. Es wird als komplettes Set geliefert und ermöglicht den direkten Austausch.</p><h3>Ihre Vorteile</h3><ul><li><p>Komplettes Kamera-Set</p></li><li><p>Bildleistung</p></li><li><p>Passgenau für das jeweilige Modell</p></li></ul><h3>Einsatzbereich</h3><p",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "bdd0359e"
+     },
+     {
+      "_id": "4ca096da"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "851c83bd",
+   "slug": "samsung-galaxy-s23-fe-hauptkamera-set-rückkamera-oem-qualität",
+   "name": "Samsung Galaxy S23 FE Hauptkamera Set – Rückkamera (OEM-Qualität)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S23 FE Hauptkamera Set</span> – Bring dein Samsung Galaxy S23 FE mit diesem Ersatzteil zurück in Bestform.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues Ersatzteil in OEM-Qualität.</p><p>Hauptkamera Set – scharfe Fotos wie gewohnt, komplett als Set für den direkten Austausch.</p><h3>Produktbeschreibung</h3><p>Dieses Hauptkamera-Set ersetzt die defekte Rückkamera Ihres Samsung-Geräts. Es wird als komplettes Set geliefert und ermöglicht den direkten Austausch.</p><h3>Ihre Vorteile</h3><ul><li><p>Komplettes Kamera-Set</p></li><li><p>Bildleistung</p></li><li><p>Passgenau für das jeweilige Modell</p></li></ul><h3>Einsatzbereich</h3><p",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "bdd0359e"
+     },
+     {
+      "_id": "f1e1c20f"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "a40b6f21",
+   "slug": "samsung-galaxy-s24-fe-frontkamera-selfie-kamera-oem-qualität",
+   "name": "Samsung Galaxy S24 FE Frontkamera – Selfie Kamera (OEM-Qualität)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S24 FE Frontkamera</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy S24 FE wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues Ersatzteil in OEM-Qualität.</p><p>Frontkamera-Modul – für scharfe Selfies und zuverlässige Videotelefonie.</p><h3>Produktbeschreibung</h3><p>Dieses Frontkamera-Modul ersetzt die defekte Selfie-Kamera Ihres Samsung-Geräts und stellt die gewohnte Bildqualität wieder her.</p><h3>Ihre Vorteile</h3><ul><li><p>Bildleistung</p></li><li><p>Passgenau für das jeweilige Modell</p></li><li><p>Einfacher Austausch</p></li></ul><h3>Einsatzbereich</h3><p>Ideal bei defekter oder ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "8.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "8bcb3b1c"
+     },
+     {
+      "_id": "4ca096da"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "1dd60fb0",
+   "slug": "samsung-galaxy-s23-fe-frontkamera-selfie-kamera-oem-qualität",
+   "name": "Samsung Galaxy S23 FE Frontkamera – Selfie Kamera (OEM-Qualität)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S23 FE Frontkamera</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy S23 FE wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues Ersatzteil in OEM-Qualität.</p><p>Frontkamera-Modul – für scharfe Selfies und zuverlässige Videotelefonie.</p><h3>Produktbeschreibung</h3><p>Dieses Frontkamera-Modul ersetzt die defekte Selfie-Kamera Ihres Samsung-Geräts und stellt die gewohnte Bildqualität wieder her.</p><h3>Ihre Vorteile</h3><ul><li><p>Bildleistung</p></li><li><p>Passgenau für das jeweilige Modell</p></li><li><p>Einfacher Austausch</p></li></ul><h3>Einsatzbereich</h3><p>Ideal bei defekter oder ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "8.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "8bcb3b1c"
+     },
+     {
+      "_id": "f1e1c20f"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "c77a503a",
+   "slug": "samsung-galaxy-a17-5g-ladebuchse-ladestecker-platine-nachbau-11",
+   "name": "Samsung Galaxy A17 5G Ladebuchse – Ladestecker Platine (Nachbau 1:1)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy A17 5G Ladebuchse</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy A17 5G wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues, hochwertiges Nachbauteil (1:1) – kein Originalteil.</p><p>Ersatz-Ladebuchse (Ladeanschluss-Flex). Die zuverlässige Lösung bei Ladeproblemen und defektem USB-Anschluss.</p><h3>Produktbeschreibung</h3><p>Diese Ladebuchse ersetzt den defekten Ladeanschluss Ihres Samsung-Geräts. Sie behebt typische Probleme wie Wackelkontakt, langsames Laden oder fehlende Verbindung zum PC.</p><h3>Ihre Vorteile</h3><ul><li><p>Behebt Ladeprobleme zuverlässig</p></li><li><p>Passgenau f",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "4.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "fc6d9dc7"
+     },
+     {
+      "_id": "f7428f35"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "18ca4789",
+   "slug": "samsung-galaxy-a57-ladebuchse-ladestecker-platine-nachbau-11",
+   "name": "Samsung Galaxy A57 Ladebuchse – Ladestecker Platine (Nachbau 1:1)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy A57 Ladebuchse</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy A57 wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues, hochwertiges Nachbauteil (1:1) – kein Originalteil.</p><p>Ersatz-Ladebuchse (Ladeanschluss-Flex). Die zuverlässige Lösung bei Ladeproblemen und defektem USB-Anschluss.</p><h3>Produktbeschreibung</h3><p>Diese Ladebuchse ersetzt den defekten Ladeanschluss Ihres Samsung-Geräts. Sie behebt typische Probleme wie Wackelkontakt, langsames Laden oder fehlende Verbindung zum PC.</p><h3>Ihre Vorteile</h3><ul><li><p>Behebt Ladeprobleme zuverlässig</p></li><li><p>Passgenau für das",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "9.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "fc6d9dc7"
+     },
+     {
+      "_id": "893f0955"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "92307ad6",
+   "slug": "samsung-galaxy-a53-5g-ladebuchse-ladestecker-platine-nachbau-11",
+   "name": "Samsung Galaxy A53 5G Ladebuchse – Ladestecker Platine (Nachbau 1:1)",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy A53 5G Ladebuchse</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy A53 5G wieder zuverlässig funktionieren soll.</p><p><span style=\"font-weight: 700\">Qualität:</span> Neues, hochwertiges Nachbauteil (1:1) – kein Originalteil.</p><p>Ersatz-Ladebuchse (Ladeanschluss-Flex). Die zuverlässige Lösung bei Ladeproblemen und defektem USB-Anschluss.</p><h3>Produktbeschreibung</h3><p>Diese Ladebuchse ersetzt den defekten Ladeanschluss Ihres Samsung-Geräts. Sie behebt typische Probleme wie Wackelkontakt, langsames Laden oder fehlende Verbindung zum PC.</p><h3>Ihre Vorteile</h3><ul><li><p>Behebt Ladeprobleme zuverlässig</p></li><li><p>Passgenau f",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "5.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "fc6d9dc7"
+     },
+     {
+      "_id": "f778bcff"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "2006463e",
+   "slug": "samsung-galaxy-a17-5g-akku-standard-kapazität-plus",
+   "name": "Samsung Galaxy A17 5G Akku – Standard Kapazität Plus",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy A17 5G Akku – Standard Kapazität Plus</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy A17 5G wieder zuverlässig funktionieren soll.</p><p>Zuverlässiger Ersatzakku mit Standard-Kapazität. Stabile Leistung für den täglichen Einsatz – die bewährte Wahl für langlebige Reparaturen.</p><h3>Produktbeschreibung</h3><p>Dieser Ersatzakku in Standard-Kapazität überzeugt durch stabile Leistungsabgabe. Er ist die bewährte Lösung für einen zuverlässigen Akkutausch.</p><h3>Ihre Vorteile</h3><ul><li><p>Stabile und zuverlässige Leistung</p></li><li><p>Kapazität entsprechend dem jeweiligen Modell</p></li><li><p>Einfacher Austausch</p></li></ul><h3>Ei",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "10.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "6b989feb"
+     },
+     {
+      "_id": "f7428f35"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "4a569edd",
+   "slug": "samsung-galaxy-a36-5g-akku-standard-kapazität-plus",
+   "name": "Samsung Galaxy A36 5G Akku – Standard Kapazität Plus",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy A36 5G Akku – Standard Kapazität Plus</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy A36 5G wieder zuverlässig funktionieren soll.</p><p>Zuverlässiger Ersatzakku mit Standard-Kapazität. Stabile Leistung für den täglichen Einsatz – die bewährte Wahl für langlebige Reparaturen.</p><h3>Produktbeschreibung</h3><p>Dieser Ersatzakku in Standard-Kapazität überzeugt durch stabile Leistungsabgabe. Er ist die bewährte Lösung für einen zuverlässigen Akkutausch.</p><h3>Ihre Vorteile</h3><ul><li><p>Stabile und zuverlässige Leistung</p></li><li><p>Kapazität entsprechend dem jeweiligen Modell</p></li><li><p>Einfacher Austausch</p></li></ul><h3>Ei",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "10.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "6b989feb"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "c2814402"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "4a0e362d",
+   "slug": "samsung-galaxy-s25-ultra-akku-standard-kapazität-plus",
+   "name": "Samsung Galaxy S25 Ultra Akku – Standard Kapazität Plus",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S25 Ultra Akku – Standard Kapazität Plus</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy S25 Ultra wieder zuverlässig funktionieren soll.</p><p>Zuverlässiger Ersatzakku mit Standard-Kapazität. Stabile Leistung für den täglichen Einsatz – die bewährte Wahl für langlebige Reparaturen.</p><h3>Produktbeschreibung</h3><p>Dieser Ersatzakku in Standard-Kapazität überzeugt durch stabile Leistungsabgabe. Er ist die bewährte Lösung für einen zuverlässigen Akkutausch.</p><h3>Ihre Vorteile</h3><ul><li><p>Stabile und zuverlässige Leistung</p></li><li><p>Kapazität entsprechend dem jeweiligen Modell</p></li><li><p>Einfacher Austausch</p></li></ul>",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "10.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "6b989feb"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "e174d341"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "43da5fd2",
+   "slug": "samsung-galaxy-s25-akku-standard-kapazität",
+   "name": "Samsung Galaxy S25 Akku – Standard Kapazität",
+   "visible": false,
+   "plainDescription": "<p><span style=\"font-weight: 700\">Samsung Galaxy S25 Akku – Standard Kapazität</span> – Das passende Ersatzteil, wenn dein Samsung Galaxy S25 wieder zuverlässig funktionieren soll.</p><p>Preiswerter Ersatzakku mit solider Leistung und zuverlässiger Qualität. Sehr gutes Preis-Leistungs-Verhältnis im Einstiegsbereich.</p><h3>Produktbeschreibung</h3><p>Dieser Ersatzakku in Standard-Kapazität ist die kostengünstige Lösung für den Akkutausch. Er bietet eine solide Leistung und zuverlässige Qualität zu einem attraktiven Preis.</p><h3>Ihre Vorteile</h3><ul><li><p>Preiswerte Reparaturlösung</p></li><li><p>Solide und zuverlässige Leistung</p></li><li><p>Sehr gutes Preis-Leistungs-Verhältnis</p></li><",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "9.99"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "IN_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "b10d482c"
+     },
+     {
+      "_id": "e32d9e39"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   }
+  },
+  {
+   "_id": "6150e6a5",
+   "slug": "samsung-galaxy-a11-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A11 (A115F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A11 (A115F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "15.34"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "09959fa1"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "d936df08",
+   "slug": "samsung-galaxy-a12-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A12 (A125F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A12 (A125F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "21.23"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "4588da95"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "5e15b7e7",
+   "slug": "samsung-galaxy-a13-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A13 (A135F/A137F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A13 (A135F/A137F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und ",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "21.23"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7a0af2ca"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "82410af6",
+   "slug": "samsung-galaxy-a15-4g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A15 4G (A155F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A15 4G (A155F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "26.89"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "674964c5"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "b55940c0",
+   "slug": "samsung-galaxy-a16-4g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A16 4G (A165F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A16 4G (A165F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "26.89"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "8ce8dff6"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "e802bd04",
+   "slug": "samsung-galaxy-a16-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A16 5G (A166B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A16 5G (A166B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "26.89"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "542e0f2e"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "35a34209",
+   "slug": "samsung-galaxy-a17-4g-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A17 4G/5G (A175F/A176B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A17 4G/5G (A175F/A176B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzis",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "28.31"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "b2f3015c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "60f740fd",
+   "slug": "samsung-galaxy-a20-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A20 (A205F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A20 (A205F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "24.78"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "53061a42"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "ba43c5bf",
+   "slug": "samsung-galaxy-a22-4g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A22 4G (A225F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A22 4G (A225F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "28.31"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "4ed8cb8e"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "0e99a988",
+   "slug": "samsung-galaxy-a24-4g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A24 4G (A245F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A24 4G (A245F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "36.8"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "280fec79"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "6204e28b",
+   "slug": "samsung-galaxy-a25-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A25 5G (A256B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A25 5G (A256B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "39.64"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "8588191d"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "dc42babd",
+   "slug": "samsung-galaxy-a26-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A26 5G (A266B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A26 5G (A266B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.47"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "408f2393"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "f2f75144",
+   "slug": "samsung-galaxy-a30-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A30 (A305F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A30 (A305F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "24.78"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7e1cf4bf"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "75fe51ec",
+   "slug": "samsung-galaxy-a31-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A31 (A315F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A31 (A315F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "24.78"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "d3b17624"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "b192c82a",
+   "slug": "samsung-galaxy-a32-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A32 5G (A326B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A32 5G (A326B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "31.14"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "f9f5959c"
+     },
+     {
+      "_id": "7410948c"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "de6df5dc",
+   "slug": "samsung-galaxy-a36-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A36 5G (A366B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A36 5G (A366B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.47"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "c2814402"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "7eef0fe9",
+   "slug": "samsung-galaxy-a41-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A41 (A415F) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A41 (A415F) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und reakti",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.47"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "9123a86b"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "f4c60ee1",
+   "slug": "samsung-galaxy-a54-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A54 5G (A546B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A54 5G (A546B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "38.22"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "ec77e715"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  },
+  {
+   "_id": "c47d38e4",
+   "slug": "samsung-galaxy-a55-5g-display-soft-oled-ohne-rahmen",
+   "name": "Samsung Galaxy A55 5G (A556B) Display – Soft OLED ohne Rahmen",
+   "visible": true,
+   "plainDescription": "<p>Soft OLED Ersatzdisplay für das Samsung Galaxy A55 5G (A556B) – ohne Rahmen, zum Einbau in den vorhandenen Geräterahmen.</p><h3>Produktbeschreibung</h3><p>Das Soft OLED Panel überzeugt durch brillante Farben, tiefes Schwarz und hohen Kontrast. Dank der flexiblen Soft-OLED-Bauweise ist das Display dünn, energieeffizient und weniger bruchanfällig als herkömmliche Hard-OLED-Panels. Die Variante ohne Rahmen ist die preisbewusste Lösung, wenn der originale Rahmen des Geräts unbeschädigt ist und weiterverwendet wird.</p><h3>Ihre Vorteile</h3><ul><li><p>Brillante OLED-Darstellung mit kräftigen Farben</p></li><li><p>Flexibles Soft-OLED-Panel – robuster als Hard OLED</p></li><li><p>Präzise und rea",
+   "actualPriceRange": {
+    "minValue": {
+     "amount": "42.47"
+    }
+   },
+   "inventory": {
+    "availabilityStatus": "OUT_OF_STOCK"
+   },
+   "directCategoriesInfo": {
+    "categories": [
+     {
+      "_id": "ade54102"
+     },
+     {
+      "_id": "7410948c"
+     },
+     {
+      "_id": "b30c5b53"
+     },
+     {
+      "_id": "891df839"
+     }
+    ]
+   },
+   "brand": {
+    "name": "D.D"
+   }
+  }
+ ]
+}

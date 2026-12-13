@@ -1,0 +1,12 @@
+{% autoescape off %}Ihre Erstattung von {{ amount }} ist fehlgeschlagen
+
+Bestellung {{ order.number }}
+
+Die Erstattung auf Ihr Zahlungsmittel ist leider fehlgeschlagen, zum Beispiel weil die Karte nicht mehr gültig ist. Der Betrag ist an uns zurückgegangen.
+
+Wir melden uns bei Ihnen, um Ihnen die {{ amount }} auf anderem Weg zu erstatten. Sie müssen nichts weiter tun; Sie können aber gern auf diese E-Mail antworten.
+
+Bestellung ansehen: {{ link }}
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

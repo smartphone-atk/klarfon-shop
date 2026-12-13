@@ -1,0 +1,44 @@
+name: Deploy production
+
+# Manual only (ADR 0012). Fast-forwards the "production" branch to a commit that is
+# already on main; Render deploys it once CI has passed for that commit.
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: "Commit on main to deploy (empty = latest main)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    name: Promote to production
+    runs-on: ubuntu-24.04
+    # Add required reviewers to this GitHub environment for a second pair of eyes.
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Resolve and check the commit
+        id: target
+        env:
+          INPUT_COMMIT: ${{ inputs.commit }}
+        run: |
+          sha=$(git rev-parse --verify "${INPUT_COMMIT:-origin/main}^{commit}")
+          git merge-base --is-ancestor "$sha" origin/main || { echo "Not on main: $sha"; exit 1; }
+          if git rev-parse --verify -q origin/production >/dev/null; then
+            git merge-base --is-ancestor origin/production "$sha" \
+              || { echo "production is not an ancestor of $sha (rollback? see docs/deployment.md)"; exit 1; }
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - name: Fast-forward production
+        run: git push origin "${{ steps.target.outputs.sha }}:refs/heads/production"

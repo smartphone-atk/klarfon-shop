@@ -1,0 +1,15 @@
+{% extends "admin/index.html" %}
+{% block content %}
+<div class="module" style="margin-bottom:20px;">
+  <h2>Offene Vorgänge</h2>
+  {% if attention %}
+    <table style="width:100%">
+      {% for label, count in attention %}<tr><td>{{ label }}</td><td style="text-align:right;font-weight:600;">{{ count }}</td></tr>{% endfor %}
+    </table>
+    <p style="padding:8px;"><a href="{% url 'admin:open_items' %}">Alle offenen Vorgänge ansehen</a></p>
+  {% else %}
+    <p style="padding:8px;">Nichts offen.</p>
+  {% endif %}
+</div>
+{{ block.super }}
+{% endblock %}

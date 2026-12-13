@@ -1,0 +1,34 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">Start</a> ›
+  <a href="{% url 'admin:payments_refund_changelist' %}">{{ opts.verbose_name_plural|capfirst }}</a> ›
+  <a href="{% url 'admin:payments_refund_change' original.pk %}">{{ original }}</a> ›
+  Manuell erstattet
+</div>
+{% endblock %}
+{% block content %}
+<div id="content-main">
+  <p>Stripe hat die Erstattung von <strong>{{ amount }}</strong> zu Bestellung
+    {{ original.order.number }} nachträglich nicht ausgezahlt
+    (Grund laut Stripe: {{ original.failure_reason|default:"keiner angegeben" }}).
+    Das Geld liegt wieder im Stripe-Guthaben. Rechnungskorrektur und Bestellstatus bleiben;
+    der Kunde wurde per E-Mail informiert.</p>
+  <p>Erfassen Sie hier, wann und wie Sie den Betrag auf anderem Weg erstattet haben.</p>
+  {% if error %}<p class="errornote">{{ error }}</p>{% endif %}
+  {% if due %}
+    <form method="post">
+      {% csrf_token %}
+      <p><label for="paid_on">Erstattet am</label><br>
+        <input id="paid_on" type="date" name="paid_on" value="{{ values.paid_on|default:today }}" required></p>
+      <p><label for="method">Weg</label><br>
+        <input id="method" name="method" value="{{ values.method|default:'Überweisung' }}" maxlength="50" required></p>
+      <p><label for="reference">Referenz (z. B. Verwendungszweck)</label><br>
+        <input id="reference" name="reference" value="{{ values.reference }}" maxlength="200" required style="width:30em"></p>
+      <p><button type="submit" class="button default">Als manuell erstattet erfassen</button></p>
+    </form>
+  {% else %}
+    <p>Status: {{ original.get_status_display }}. Hier ist nichts offen.</p>
+  {% endif %}
+</div>
+{% endblock %}

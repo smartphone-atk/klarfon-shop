@@ -1,0 +1,20 @@
+{% autoescape off %}Guten Tag {{ f.merchant.name }},
+
+Sie haben einen neuen Auftrag von Klarfon: {{ order.number }}.
+
+Bitte bestätigen Sie den Auftrag und melden Sie den Versand bis {{ deadline|date:"d.m.Y, H:i" }} Uhr über diesen Link:
+{{ link }}
+
+Lieferadresse (bitte direkt an diese Adresse senden):
+{% for line in address %}{{ line }}
+{% endfor %}
+Artikel:
+{% for line in lines %}{{ line.qty }} x {{ line.title }} (Ihre Art.-Nr. {{ line.sku }}) - Einkaufspreis {{ line.unit }} pro Stück
+{% endfor %}
+Einkaufspreis gesamt: {{ purchase_total }}
+
+Der Link gilt nur für diesen Auftrag. Bitte nicht weitergeben.
+
+Vielen Dank
+Ihr Klarfon-Team
+{% endautoescape %}

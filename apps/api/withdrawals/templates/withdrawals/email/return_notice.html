@@ -1,0 +1,17 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<h1 style="font-size:22px;margin:0 0 12px;">Rücksendung zu Auftrag {{ order.number }}</h1>
+<p style="margin:0 0 12px;">Guten Tag {{ merchant.name }}, zu diesem Auftrag hat die Kundin oder der Kunde den Vertrag widerrufen (Widerruf {{ withdrawal.reference }}). Diese Teile kommen zurück:</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:12px 0;">
+  {% for line in lines %}<tr><td style="padding:8px 0;border-bottom:1px solid #e5e5e5;">{{ line.qty }} × {{ line.title }}<br><span style="color:#6b6b6b;">Ihre Art.-Nr. {{ line.sku }}</span></td></tr>{% endfor %}
+</table>
+{% if to_merchant %}
+<p style="margin:0 0 4px;">Die Teile werden an Ihre Rücksendeadresse geschickt:</p>
+<p style="margin:0 0 12px;">{% for l in address %}{{ l }}<br>{% endfor %}</p>
+<p style="margin:0 0 12px;">Bitte melden Sie den Eingang über diesen Link, sobald das Paket da ist.</p>
+{% include "notifications/email/_button.html" with href=link label="Eingang melden" %}
+<p style="margin:12px 0 0;color:#6b6b6b;">Der Link gilt nur für diese Rücksendung. Bitte nicht weitergeben.</p>
+{% else %}
+<p style="margin:0 0 12px;">Die Teile gehen an Klarfon. Sie müssen nichts tun; wir melden uns, falls etwas zu klären ist.</p>
+{% endif %}
+{% endblock %}

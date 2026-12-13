@@ -1,0 +1,5 @@
+{% extends "admin/change_form.html" %}
+{% block object-tools-items %}
+  {% if original.order and perms.withdrawals.add_return %}<li><a href="{% url 'admin:withdrawals_withdrawalrequest_return' original.pk %}">Rücksendung anlegen</a></li>{% endif %}
+  {{ block.super }}
+{% endblock %}

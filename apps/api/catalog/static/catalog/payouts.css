@@ -1,0 +1,12 @@
+/* Abrechnung page (ADR 0025). Amounts never break before the euro sign. */
+.payouts .amount {
+  white-space: nowrap;
+  text-align: end;
+}
+.payouts form label {
+  display: block;
+  margin-block-end: 4px;
+}
+.payout-month {
+  margin-block: 12px;
+}

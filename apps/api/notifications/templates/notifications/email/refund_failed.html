@@ -1,0 +1,8 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<h1 style="font-size:22px;margin:0 0 12px;">Ihre Erstattung von {{ amount }} ist fehlgeschlagen</h1>
+<p style="margin:0 0 12px;">Bestellung <strong>{{ order.number }}</strong></p>
+<p style="margin:0 0 12px;">Die Erstattung auf Ihr Zahlungsmittel ist leider fehlgeschlagen, zum Beispiel weil die Karte nicht mehr gültig ist. Der Betrag ist an uns zurückgegangen.</p>
+<p style="margin:0 0 12px;">Wir melden uns bei Ihnen, um Ihnen die {{ amount }} auf anderem Weg zu erstatten. Sie müssen nichts weiter tun; Sie können aber gern auf diese E-Mail antworten.</p>
+{% include "notifications/email/_button.html" with href=link label="Bestellung ansehen" %}
+{% endblock %}

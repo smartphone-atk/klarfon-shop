@@ -1,0 +1,40 @@
+{% extends "merchants/base.html" %}
+{% block title %}Rücksendung {{ withdrawal.reference }} | Klarfon{% endblock %}
+{% block content %}
+<div class="head">
+  <p class="muted">Rücksendung für {{ merchant.name }}</p>
+  <h1>Rücksendung zu Auftrag {{ order.number }}</h1>
+  <p class="status">Status: {{ status_label }}</p>
+  <p class="muted">Widerruf {{ withdrawal.reference }}. Die Kundin oder der Kunde sendet diese Teile an Ihre Rücksendeadresse.</p>
+</div>
+
+<section aria-labelledby="items">
+  <h2 id="items">Erwartete Teile</h2>
+  <table>
+    <thead><tr><th>Menge</th><th>Artikel</th></tr></thead>
+    <tbody>
+    {% for line in lines %}
+      <tr><td class="qty">{{ line.qty }} ×</td><td>{{ line.title }}<br><span class="muted">Ihre Art.-Nr. {{ line.sku }}</span></td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section aria-labelledby="address">
+  <h2 id="address">An diese Adresse</h2>
+  <address>{% for l in address %}{{ l }}<br>{% endfor %}</address>
+</section>
+
+{% if open %}
+  <section aria-labelledby="received" class="action">
+    <h2 id="received">Ware erhalten</h2>
+    <p class="muted">Bitte erst melden, wenn das Paket bei Ihnen angekommen ist. Danach erstattet Klarfon der Kundin oder dem Kunden den Kaufpreis.</p>
+    <form method="post">{% csrf_token %}
+      <input type="hidden" name="action" value="received">
+      <button type="submit">Ware erhalten</button>
+    </form>
+  </section>
+{% else %}
+  <section class="done-note"><p>Eingang gemeldet{% if ret.received_at %} am {{ ret.received_at|date:"d.m.Y, H:i" }} Uhr{% endif %}. Vielen Dank.</p></section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,16 @@
+{% autoescape off %}Ihr Widerruf ist eingegangen
+
+Guten Tag {{ req.name }},
+
+wir bestätigen den Eingang Ihrer Widerrufserklärung am {{ received|date:"d.m.Y" }} um {{ received|date:"H:i" }} Uhr.
+
+Vorgangsnummer: {{ req.reference }}
+Bestellnummer: {{ req.order_number|default:"nicht angegeben" }}
+Name: {{ req.name }}
+E-Mail: {{ req.email }}
+{% if req.message %}Ihre Nachricht: {{ req.message }}
+{% endif %}
+Wir melden uns mit den nächsten Schritten zur Rücksendung und Erstattung.
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

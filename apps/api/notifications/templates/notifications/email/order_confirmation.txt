@@ -1,0 +1,25 @@
+{% autoescape off %}Danke für Ihre Bestellung
+
+Ihre Zahlung ist eingegangen. Bestellnummer: {{ order.number }}
+
+{% for line in lines %}{{ line.qty }} x {{ line.title }}: {{ line.total }}
+{% endfor %}
+Zwischensumme: {{ items_total }}
+Versand: {{ shipping }}
+Gesamtsumme inkl. MwSt.: {{ total }}
+{% if address %}
+Lieferadresse:
+{% for line in address %}{{ line }}
+{% endfor %}{% endif %}
+Ihre Teile werden von unseren Partnerhändlern in Berlin versendet. Kommen sie in mehreren Paketen, erhalten Sie für jede Sendung eine eigene E-Mail mit Sendungsnummer.
+
+Bestellung ansehen: {{ link }}
+
+{% if invoice %}Ihre Rechnung {{ invoice.number }} finden Sie im Anhang.{% else %}Ihre Rechnung senden wir Ihnen in Kürze.{% endif %}
+
+{% if legal %}{% for doc in legal %}
+{{ doc.text }}
+{% endfor %}{% else %}[Platzhalter] Hier folgen AGB, Widerrufsbelehrung und Muster-Widerrufsformular in der vom Anwalt freigegebenen Fassung.{% endif %}
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

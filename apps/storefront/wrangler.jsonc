@@ -1,0 +1,18 @@
+// Cloudflare Workers (ADR 0032). Built with NITRO_PRESET=cloudflare_module; Nitro writes
+// the final config into .output and merges this file into it.
+{
+  "name": "klarfon",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    // Wix as the shop backend, on its own: the products of the sp-atk.de store (ADR 0031).
+    "NUXT_SHOP_BACKEND": "wix",
+    // Visitor client ID of the store's Wix Headless project; meant for visitors, not secret.
+    "NUXT_WIX_CLIENT_ID": "07feddaa-2da7-490b-b556-fdcf88424e7b",
+    // No Django API here: legal and info pages show placeholders (ADR 0032).
+    "NUXT_API_ORIGIN": "",
+    "NUXT_PUBLIC_SITE_URL": "https://klarfon.smartphoneatkberlin.workers.dev",
+    // A test address: keep it out of search engines.
+    "NUXT_PUBLIC_INDEXABLE": "false"
+  }
+}

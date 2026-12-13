@@ -1,0 +1,14 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<h1 style="font-size:22px;margin:0 0 12px;">Rücksendung zu Ihrem Widerruf {{ withdrawal.reference }}</h1>
+<p style="margin:0 0 12px;">Guten Tag {{ withdrawal.name }}, bitte senden Sie die folgenden Teile an die jeweils genannte Adresse zurück und legen Sie einen Zettel mit der Referenz <strong>{{ withdrawal.reference }}</strong> bei.</p>
+{% for r in returns %}
+<h2 style="font-size:16px;margin:16px 0 4px;">Paket {{ forloop.counter }}{% if returns|length > 1 %} von {{ returns|length }}{% endif %}</h2>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:4px 0 8px;">
+  {% for line in r.lines %}<tr><td style="padding:6px 0;border-bottom:1px solid #e5e5e5;">{{ line.qty }} × {{ line.title }}</td></tr>{% endfor %}
+</table>
+<p style="margin:0 0 12px;">an:<br>{% for l in r.address %}{{ l }}<br>{% endfor %}</p>
+{% endfor %}
+<p style="margin:0 0 12px;">Sobald die Teile angekommen sind oder Sie uns den Versand nachweisen (zum Beispiel mit der Sendungsnummer als Antwort auf diese E-Mail), erstatten wir Ihnen den Kaufpreis auf das Zahlungsmittel, mit dem Sie bezahlt haben.</p>
+<p style="margin:0 0 12px;color:#6b6b6b;">Bestellung {{ withdrawal.order.number }}</p>
+{% endblock %}

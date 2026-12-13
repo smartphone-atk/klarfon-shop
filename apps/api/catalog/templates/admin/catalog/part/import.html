@@ -1,0 +1,41 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">Start</a> ›
+  <a href="{% url 'admin:catalog_part_changelist' %}">{{ opts.verbose_name_plural|capfirst }}</a> ›
+  {{ title }}
+</div>
+{% endblock %}
+{% block content %}
+<div id="content-main">
+  <p>Eine Zeile = ein Teil mit dem Angebot eines Händlers. Vorhandene Teile werden über den
+    Slug erkannt und aktualisiert. Gespeichert wird nur, wenn keine Zeile einen Fehler hat.
+    <a href="{% url 'admin:catalog_part_import_template' %}">Vorlage herunterladen</a></p>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <p><input type="file" name="file" accept=".csv,text/csv" required></p>
+    <p>
+      <button type="submit" name="action" value="check" class="button">Prüfen</button>
+      <button type="submit" name="action" value="import" class="button default">Importieren</button>
+    </p>
+  </form>
+
+  {% if result %}
+    <h2>{{ checked_name }}</h2>
+    {% if result.errors %}
+      <p class="errornote">{{ result.errors|length }} Fehler. Nichts wurde gespeichert.</p>
+      <table>
+        <thead><tr><th>Zeile</th><th>Spalte</th><th>Fehler</th></tr></thead>
+        <tbody>
+          {% for error in result.errors %}
+            <tr><td>Zeile {{ error.line }}</td><td>{{ error.column }}</td><td>{{ error.message }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p>Keine Fehler: {{ result.created }} neu, {{ result.updated }} geändert.
+        Zum Speichern dieselbe Datei mit „Importieren“ hochladen.</p>
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}

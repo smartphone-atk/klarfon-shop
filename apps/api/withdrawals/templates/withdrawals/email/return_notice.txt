@@ -1,0 +1,18 @@
+{% autoescape off %}Guten Tag {{ merchant.name }},
+
+zu Auftrag {{ order.number }} hat die Kundin oder der Kunde den Vertrag widerrufen (Widerruf {{ withdrawal.reference }}). Diese Teile kommen zurück:
+
+{% for line in lines %}{{ line.qty }} x {{ line.title }} (Ihre Art.-Nr. {{ line.sku }})
+{% endfor %}
+{% if to_merchant %}Die Teile werden an Ihre Rücksendeadresse geschickt:
+{% for l in address %}{{ l }}
+{% endfor %}
+Bitte melden Sie den Eingang über diesen Link, sobald das Paket da ist:
+{{ link }}
+
+Der Link gilt nur für diese Rücksendung. Bitte nicht weitergeben.
+{% else %}Die Teile gehen an Klarfon. Sie müssen nichts tun; wir melden uns, falls etwas zu klären ist.
+{% endif %}
+Vielen Dank
+Ihr Klarfon-Team
+{% endautoescape %}

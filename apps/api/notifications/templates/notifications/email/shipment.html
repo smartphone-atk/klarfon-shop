@@ -1,0 +1,10 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<h1 style="font-size:22px;margin:0 0 12px;">Ihre Sendung ist unterwegs</h1>
+<p style="margin:0 0 12px;">Bestellung <strong>{{ order.number }}</strong> · Sendung {{ index }} von {{ count }}</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:12px 0;">
+  {% for item in items %}<tr><td style="padding:8px 0;border-bottom:1px solid #e5e5e5;">{{ item.qty }} × {{ item.title }}</td></tr>{% endfor %}
+</table>
+<p style="margin:12px 0;">Versanddienstleister: <strong>{{ f.carrier }}</strong><br>Sendungsnummer: <strong>{{ f.tracking_number }}</strong></p>
+{% include "notifications/email/_button.html" with href=link label="Bestellung ansehen" %}
+{% endblock %}

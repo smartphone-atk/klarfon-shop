@@ -1,0 +1,66 @@
+{% extends "admin/base_site.html" %}
+{% load static %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'catalog/payouts.css' %}">{% endblock %}
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">Start</a> ›
+  <a href="{% url 'admin:catalog_merchant_changelist' %}">{{ opts.verbose_name_plural|capfirst }}</a> ›
+  Abrechnung
+</div>
+{% endblock %}
+{% block content %}
+<div id="content-main">
+  <p>Einkaufspreise netto der im Monat versendeten Teile, abzüglich der im Monat erstatteten
+    Rücksendungen (wenn beim Händler so eingestellt), dazu die USt je Steuersatz der Position.
+    Kleinunternehmer ohne USt. Ob daraus eine Gutschrift oder die Rechnung des Händlers wird,
+    klärt die Steuerberatung.</p>
+  <form method="get" class="payout-month">
+    <a href="?monat={{ prev }}">‹ Vormonat</a>
+    <label for="monat">Monat</label>
+    <input id="monat" type="month" name="monat" value="{{ month_value }}">
+    <button type="submit" class="button">Anzeigen</button>
+    <a href="?monat={{ next }}">Folgemonat ›</a>
+  </form>
+  <table class="payouts">
+    <thead>
+      <tr>
+        <th>Händler</th><th>USt-Status</th><th>Versendet</th><th>Zurück</th>
+        <th>Netto</th><th>USt</th><th>Brutto</th><th>Bezahlt</th><th>CSV</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+        <tr>
+          <td><a href="{% url 'admin:catalog_merchant_change' row.s.merchant.pk %}">{{ row.s.merchant.name }}</a>
+            {% if not row.s.merchant.active %}(inaktiv){% endif %}</td>
+          <td>{{ row.s.merchant.get_vat_status_display }}</td>
+          <td>{{ row.shipped }}</td>
+          <td>{{ row.returned }}{% if not row.s.merchant.returns_deducted %} (nicht abgezogen){% endif %}</td>
+          <td class="amount">{{ row.net }}</td>
+          <td class="amount">{{ row.vat }}</td>
+          <td class="amount"><strong>{{ row.gross }}</strong>
+            {% if row.s.missing %}<br><span class="errornote">{{ row.s.missing }} ohne Einkaufspreis</span>{% endif %}</td>
+          <td>
+            {% if row.s.payout %}
+              {{ row.paid }} am {{ row.s.payout.paid_on|date:"d.m.Y" }} ({{ row.s.payout.reference }})
+              {% if row.difference %}<br><strong>Differenz seit der Zahlung: {{ row.difference }}</strong>{% endif %}
+            {% elif row.payable and can_pay %}
+              <form method="post">
+                {% csrf_token %}
+                <input type="hidden" name="merchant" value="{{ row.s.merchant.pk }}">
+                <label>Datum <input type="date" name="paid_on" value="{{ today }}" required></label>
+                <label>Referenz <input name="reference" maxlength="100" required size="14"></label>
+                <button type="submit" class="button">Als bezahlt erfassen</button>
+              </form>
+            {% else %}–{% endif %}
+          </td>
+          <td><a href="{% url 'admin:catalog_merchant_statement' row.s.merchant.pk year month %}">CSV</a></td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="9">Keine Händler.</td></tr>
+      {% endfor %}
+    </tbody>
+    <tfoot><tr><th colspan="6">Summe brutto</th><th class="amount">{{ total }}</th><th colspan="2"></th></tr></tfoot>
+  </table>
+</div>
+{% endblock %}

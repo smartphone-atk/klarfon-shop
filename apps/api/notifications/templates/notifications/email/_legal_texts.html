@@ -1,0 +1,10 @@
+{% if legal %}
+<div style="margin-top:24px;padding-top:12px;border-top:1px solid #e5e5e5;font-size:13px;color:#0a0a0a;">
+  {% for doc in legal %}<div style="margin-bottom:16px;">{{ doc.html|safe }}</div>{% endfor %}
+</div>
+{% else %}
+<!-- No AGB/Widerruf version was in force when this order was placed. Do not go live like this. -->
+<div style="margin-top:20px;padding:12px;border:1px dashed #c81e1e;border-radius:6px;font-size:13px;color:#6b6b6b;">
+  [Platzhalter] Hier folgen AGB, Widerrufsbelehrung und Muster-Widerrufsformular in der vom Anwalt freigegebenen Fassung.
+</div>
+{% endif %}

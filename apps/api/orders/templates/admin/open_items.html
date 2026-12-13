@@ -1,0 +1,29 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">Start</a> › Offene Vorgänge</div>{% endblock %}
+{% block content %}
+<div id="content-main">
+  {% for label, rows in groups %}
+    <div class="module" style="margin-bottom:16px;">
+      <h2>{{ label }} ({{ rows|length }})</h2>
+      {% if rows %}
+        <table style="width:100%">
+          <thead><tr><th>Bestellung</th><th>Status</th><th>Seit</th><th></th><th></th></tr></thead>
+          <tbody>
+          {% for row in rows %}
+            <tr>
+              <td>{% if row.order_url %}<a href="{{ row.order_url }}">{{ row.number }}</a>{% else %}{{ row.number }}{% endif %}</td>
+              <td>{{ row.status }}</td>
+              <td>{{ row.since|date:"d.m.Y H:i" }}</td>
+              <td>{{ row.detail }}</td>
+              <td>{% if row.action_url %}<a href="{{ row.action_url }}">{{ row.action_label }}</a>{% endif %}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      {% else %}
+        <p style="padding:8px;">Nichts.</p>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+{% endblock %}

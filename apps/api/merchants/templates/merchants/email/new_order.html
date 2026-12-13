@@ -1,0 +1,17 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<p style="margin:0 0 12px;">Guten Tag {{ f.merchant.name }},</p>
+<h1 style="font-size:22px;margin:0 0 12px;">Neuer Auftrag {{ order.number }}</h1>
+<p style="margin:0 0 12px;">Bitte bestätigen Sie den Auftrag und melden Sie den Versand bis <strong>{{ deadline|date:"d.m.Y, H:i" }} Uhr</strong>.</p>
+{% include "notifications/email/_button.html" with href=link label="Auftrag öffnen" %}
+<p style="margin:12px 0 4px;font-weight:600;">Lieferadresse (bitte direkt an diese Adresse senden)</p>
+<p style="margin:0 0 12px;">{% for line in address %}{{ line }}<br>{% endfor %}</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:12px 0;">
+  {% for line in lines %}<tr>
+    <td style="padding:8px 0;border-bottom:1px solid #e5e5e5;">{{ line.qty }} × {{ line.title }}<br><span style="color:#6b6b6b;font-size:13px;">Ihre Art.-Nr. {{ line.sku }}</span></td>
+    <td align="right" style="padding:8px 0;border-bottom:1px solid #e5e5e5;white-space:nowrap;">{{ line.unit }} / Stück</td>
+  </tr>{% endfor %}
+  <tr><td style="padding:6px 0;font-weight:700;">Einkaufspreis gesamt</td><td align="right" style="padding:6px 0;font-weight:700;">{{ purchase_total }}</td></tr>
+</table>
+<p style="margin:0;color:#6b6b6b;font-size:13px;">Der Link gilt nur für diesen Auftrag. Bitte nicht weitergeben.</p>
+{% endblock %}

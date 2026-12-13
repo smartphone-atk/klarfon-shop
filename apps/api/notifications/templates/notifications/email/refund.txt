@@ -1,0 +1,15 @@
+{% autoescape off %}Wir haben Ihnen {{ amount }} erstattet
+
+Bestellung {{ order.number }}
+
+{% for item in items %}{{ item.qty }} x {{ item.title }}: {{ item.total }}
+{% endfor %}{% if shipping_back %}Versand: {{ shipping_back }}
+{% endif %}
+Der Betrag geht auf das Zahlungsmittel zurück, mit dem Sie bezahlt haben. Je nach Bank dauert die Gutschrift einige Tage.
+
+Im Anhang finden Sie die Stornorechnung und, falls Sie Teile behalten, die neue Rechnung.
+
+Bestellung ansehen: {{ link }}
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

@@ -1,0 +1,18 @@
+{% load static %}<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="same-origin">
+  <title>{% block title %}Klarfon Auftrag{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'merchants/merchant.css' %}">
+</head>
+<body>
+  <header class="bar">
+    <span class="logo">klarfon<span class="dashes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+    <span class="bar-label">Händlerauftrag</span>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

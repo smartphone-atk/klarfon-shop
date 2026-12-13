@@ -1,0 +1,17 @@
+{% autoescape off %}Rücksendung zu Ihrem Widerruf {{ withdrawal.reference }}
+
+Guten Tag {{ withdrawal.name }},
+
+bitte senden Sie die folgenden Teile an die jeweils genannte Adresse zurück und legen Sie einen Zettel mit der Referenz {{ withdrawal.reference }} bei.
+{% for r in returns %}
+Paket {{ forloop.counter }}{% if returns|length > 1 %} von {{ returns|length }}{% endif %}:
+{% for line in r.lines %}{{ line.qty }} x {{ line.title }}
+{% endfor %}an:
+{% for l in r.address %}{{ l }}
+{% endfor %}{% endfor %}
+Sobald die Teile angekommen sind oder Sie uns den Versand nachweisen (zum Beispiel mit der Sendungsnummer als Antwort auf diese E-Mail), erstatten wir Ihnen den Kaufpreis auf das Zahlungsmittel, mit dem Sie bezahlt haben.
+
+Bestellung {{ withdrawal.order.number }}
+
+Klarfon · {{ storefront_url }}
+{% endautoescape %}

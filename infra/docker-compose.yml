@@ -1,0 +1,90 @@
+# Local stack: Postgres, Django API and Nuxt storefront.
+# Start with `make up` from the repository root.
+# Settings come from infra/.env (copy infra/.env.example). Never commit .env.
+services:
+  postgres:
+    image: postgres:17
+    env_file:
+      - path: .env
+        required: true
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata17:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: ../apps/api
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.dev
+      RUN_MIGRATIONS: "1"
+      EMAIL_URL: smtp://mailpit:1025
+      PUBLIC_API_URL: http://localhost:8000
+      TEAM_ALERT_EMAIL: team@klarfon.local
+    ports:
+      - "8000:8000"
+    volumes:
+      # Invoices and images locally. Production uses object storage (ADR 0013).
+      - media:/app/media
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz/')"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  storefront:
+    build: ../apps/storefront
+    environment:
+      NUXT_API_ORIGIN: http://api:8000
+      NUXT_PUBLIC_SITE_URL: http://localhost:3000
+      # Images come from the API over plain http locally.
+      NUXT_CSP_IMG_SRC: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  # Merchant reminders and timeouts. Production uses Render cron jobs (render.yaml).
+  scheduler:
+    build: ../apps/api
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.dev
+      EMAIL_URL: smtp://mailpit:1025
+      PUBLIC_API_URL: http://localhost:8000
+      TEAM_ALERT_EMAIL: team@klarfon.local
+    entrypoint: ["sh", "-c"]
+    # Merchant deadlines every 5 minutes; Merchant Center sync (sends only changes,
+    # does nothing until MERCHANT_* settings exist).
+    command: ["while true; do python manage.py process_fulfilment_deadlines; python manage.py sync_merchant_center; sleep 300; done"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Catches all outgoing email locally. Inbox: http://localhost:8025
+  mailpit:
+    image: axllent/mailpit:v1.31.5
+    ports:
+      - "8025:8025"
+
+volumes:
+  pgdata17:
+  media:

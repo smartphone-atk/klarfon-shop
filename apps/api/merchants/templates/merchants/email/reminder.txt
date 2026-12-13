@@ -1,0 +1,13 @@
+{% autoescape off %}Guten Tag {{ f.merchant.name }},
+
+der Auftrag {{ order.number }} ist noch nicht bestätigt. Bitte bestätigen Sie ihn und melden Sie den Versand bis {{ deadline|date:"d.m.Y, H:i" }} Uhr.
+
+Bitte verwenden Sie diesen neuen Link (der Link aus der ersten E-Mail gilt nicht mehr):
+{{ link }}
+
+Artikel:
+{% for line in lines %}{{ line.qty }} x {{ line.title }} (Ihre Art.-Nr. {{ line.sku }})
+{% endfor %}
+Vielen Dank
+Ihr Klarfon-Team
+{% endautoescape %}

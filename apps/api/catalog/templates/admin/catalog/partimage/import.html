@@ -1,0 +1,49 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">Start</a> ›
+  <a href="{% url 'admin:catalog_partimage_changelist' %}">{{ opts.verbose_name_plural|capfirst }}</a> ›
+  {{ title }}
+</div>
+{% endblock %}
+{% block content %}
+<div id="content-main">
+  <p>Dateiname = Slug des Teils: <code>iphone-13-display-soft-oled.jpg</code> ist das erste Bild,
+    <code>iphone-13-display-soft-oled-2.jpg</code> das zweite. Ein Bild an derselben Stelle wird
+    ersetzt. JPEG, PNG oder WebP, mindestens 500 × 500 px, höchstens {{ max_files }} Bilder pro ZIP (mehr: <code>manage.py import_images</code>).
+    Gespeichert wird nur, wenn keine Datei einen Fehler hat.</p>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <p><input type="file" name="file" accept=".zip,application/zip" required></p>
+    <p>
+      <button type="submit" name="action" value="check" class="button">Prüfen</button>
+      <button type="submit" name="action" value="import" class="button default">Importieren</button>
+    </p>
+  </form>
+
+  {% if result %}
+    <h2>{{ checked_name }}</h2>
+    {% if result.errors %}
+      <p class="errornote">{{ result.errors|length }} Fehler. Nichts wurde gespeichert.</p>
+      <table>
+        <thead><tr><th>Datei</th><th>Fehler</th></tr></thead>
+        <tbody>
+          {% for error in result.errors %}<tr><td>{{ error.name|default:"–" }}</td><td>{{ error.message }}</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    {% endif %}
+    {% if result.items %}
+      <table>
+        <thead><tr><th>Datei</th><th>Teil</th><th>Bild</th><th></th></tr></thead>
+        <tbody>
+          {% for item in result.items %}
+            <tr><td>{{ item.name }}</td><td>{{ item.slug }}</td><td>{{ item.position }}</td>
+              <td>{% if item.replaces %}ersetzt das vorhandene{% else %}neu{% endif %}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% if not result.errors %}<p>Keine Fehler. Zum Speichern dieselbe Datei mit „Importieren“ hochladen.</p>{% endif %}
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}

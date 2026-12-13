@@ -1,0 +1,40 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">Start</a> ›
+  <a href="{% url 'admin:withdrawals_return_changelist' %}">{{ opts.verbose_name_plural|capfirst }}</a> ›
+  <a href="{% url 'admin:withdrawals_return_change' original.pk %}">{{ original }}</a> ›
+  Bearbeiten
+</div>
+{% endblock %}
+{% block content %}
+<div id="content-main">
+  <p>Bestellung <a href="{% url 'admin:orders_order_change' original.order.pk %}">{{ original.order.number }}</a>,
+    Widerruf <a href="{% url 'admin:withdrawals_withdrawalrequest_change' original.withdrawal.pk %}">{{ original.withdrawal.reference }}</a>.
+    Status: <strong>{{ original.get_status_display }}</strong>.
+    Erstatten spätestens bis <strong>{{ deadline|date:"d.m.Y" }}</strong>.</p>
+  {% if error %}<p class="errornote">{{ error }}</p>{% endif %}
+  <h2>Teile</h2>
+  <ul>{% for rl in lines %}<li>{{ rl.qty }} × {{ rl.order_line.title }}</li>{% endfor %}</ul>
+  <h2>Rücksendeadresse ({{ original.get_destination_display }})</h2>
+  <address>{% for l in address %}{{ l }}<br>{% endfor %}</address>
+  {% if original.status == "expected" %}
+    <form method="post">{% csrf_token %}<input type="hidden" name="action" value="received">
+      <p><button type="submit" class="button">Ware erhalten</button></p></form>
+    <form method="post">{% csrf_token %}<input type="hidden" name="action" value="proof">
+      <p><label for="proof">Rücksendenachweis (z. B. Sendungsnummer)</label><br>
+        <input id="proof" name="proof" value="{{ original.proof }}" maxlength="200" required style="width:24em">
+        <button type="submit" class="button">Nachweis erfassen</button></p></form>
+  {% else %}
+    <p>Eingang am {{ original.received_at|date:"d.m.Y, H:i" }} Uhr ({{ original.received_by }}).</p>
+  {% endif %}
+  {% if original.proof %}<p>Nachweis: {{ original.proof }}</p>{% endif %}
+  {% if original.refund %}<p>Erstattung: <a href="{% url 'admin:payments_refund_change' original.refund.pk %}">{{ original.refund.get_status_display }}</a></p>{% endif %}
+  {% if can_refund and not ready %}<p>Erstatten ist möglich, sobald die Ware erhalten ist oder ein Nachweis vorliegt.</p>{% endif %}
+  {% if can_refund and ready %}
+    <form method="post">{% csrf_token %}<input type="hidden" name="action" value="refund">
+      <p><button type="submit" class="button default">Erstatten</button>
+        Erstattet genau diese Teile über Stripe (Stornorechnung und, falls etwas bleibt, neue Rechnung).</p></form>
+  {% endif %}
+</div>
+{% endblock %}

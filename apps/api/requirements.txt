@@ -1,0 +1,16 @@
+Django==6.0.9
+djangorestframework==3.18.3
+psycopg[binary]==3.3.6
+stripe==16.0.1
+django-environ==0.14.0
+gunicorn==26.2.0
+whitenoise==6.12.0
+reportlab==5.0.1
+pillow==12.3.0
+google-auth==2.62.0
+requests==2.34.2
+django-storages[s3]==1.14.6
+boto3==1.43.120
+sentry-sdk==2.73.0
+django-otp==1.7.5
+qrcode==8.2

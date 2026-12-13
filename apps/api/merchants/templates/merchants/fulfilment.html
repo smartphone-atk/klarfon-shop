@@ -1,0 +1,85 @@
+{% extends "merchants/base.html" %}
+{% block title %}Auftrag {{ order.number }} | Klarfon{% endblock %}
+{% block content %}
+<div class="head">
+  <p class="muted">Auftrag für {{ f.merchant.name }}</p>
+  <h1>Auftrag {{ order.number }}</h1>
+  {% if f.status == "awaiting_merchant" or f.status == "confirmed" or f.status == "shipped" %}
+  <ol class="steps" aria-label="Ablauf">
+    <li{% if f.status == "awaiting_merchant" %} aria-current="step"{% else %} class="done"{% endif %}>Bestätigen</li>
+    <li{% if f.status == "confirmed" %} aria-current="step"{% elif f.status == "shipped" %} class="done"{% endif %}>Versenden</li>
+    <li{% if f.status == "shipped" %} aria-current="step" class="done"{% endif %}>Versendet</li>
+  </ol>
+  {% endif %}
+  <p class="status">Status: {{ status_label }}</p>
+  {% if editable %}<p class="deadline">Bitte bestätigen und versenden bis <strong>{{ deadline|date:"d.m.Y, H:i" }} Uhr</strong>.</p>{% endif %}
+</div>
+
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+
+<section aria-labelledby="ship-to">
+  <h2 id="ship-to">Lieferadresse</h2>
+  {% if address %}<address>{% for line in address %}{{ line }}<br>{% endfor %}</address>
+  <p class="muted">Bitte direkt an diese Adresse senden.</p>
+  {% else %}<p class="muted">Keine Adresse hinterlegt. Bitte Klarfon kontaktieren.</p>{% endif %}
+</section>
+
+<section aria-labelledby="items">
+  <h2 id="items">Artikel</h2>
+  <table>
+    <thead><tr><th>Menge</th><th>Artikel</th><th class="num">Einkaufspreis</th></tr></thead>
+    <tbody>
+    {% for line in lines %}
+      <tr>
+        <td class="qty">{{ line.qty }} ×</td>
+        <td>{{ line.title }}<br><span class="muted">Ihre Art.-Nr. {{ line.sku }}</span></td>
+        <td class="num">{{ line.unit }} / Stück<br><span class="muted">{{ line.total }}</span></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+    <tfoot><tr><th colspan="2">Einkaufspreis gesamt</th><td class="num"><strong>{{ purchase_total }}</strong></td></tr></tfoot>
+  </table>
+</section>
+
+{% if editable %}
+  {% if f.status == "awaiting_merchant" %}
+  <section aria-labelledby="confirm" class="action">
+    <h2 id="confirm">1. Auftrag bestätigen</h2>
+    <p class="muted">Sagt Klarfon, dass Sie liefern können.</p>
+    <form method="post">{% csrf_token %}
+      <input type="hidden" name="action" value="confirm">
+      <button type="submit">Auftrag bestätigen</button>
+    </form>
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="ship" class="action">
+    <h2 id="ship">{% if f.status == "awaiting_merchant" %}2. {% endif %}Versand melden</h2>
+    <form method="post">{% csrf_token %}
+      <input type="hidden" name="action" value="ship">
+      <label>Versanddienstleister <input name="carrier" value="DHL" maxlength="50" required autocomplete="off"></label>
+      <label>Sendungsnummer <input name="tracking_number" maxlength="100" required autocomplete="off" inputmode="text"></label>
+      <button type="submit">Als versendet melden</button>
+    </form>
+  </section>
+
+  <section class="reject">
+    <details>
+      <summary>Auftrag kann nicht geliefert werden</summary>
+      <form method="post">{% csrf_token %}
+        <input type="hidden" name="action" value="reject">
+        <label>Grund <textarea name="reason" rows="3" maxlength="500" required></textarea></label>
+        <button type="submit" class="secondary">Auftrag ablehnen</button>
+      </form>
+    </details>
+  </section>
+{% else %}
+  <section class="done-note">
+    {% if f.status == "shipped" %}
+      <p>Versendet mit {{ f.carrier }}, Sendungsnummer {{ f.tracking_number }}. Vielen Dank.</p>
+    {% else %}
+      <p>Dieser Auftrag ist abgeschlossen. Bei Fragen bitte Klarfon kontaktieren.</p>
+    {% endif %}
+  </section>
+{% endif %}
+{% endblock %}

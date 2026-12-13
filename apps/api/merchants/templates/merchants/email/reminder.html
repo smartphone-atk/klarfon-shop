@@ -1,0 +1,8 @@
+{% extends "notifications/email/base.html" %}
+{% block content %}
+<p style="margin:0 0 12px;">Guten Tag {{ f.merchant.name }},</p>
+<h1 style="font-size:22px;margin:0 0 12px;">Erinnerung: Auftrag {{ order.number }}</h1>
+<p style="margin:0 0 12px;">Der Auftrag ist noch nicht bestätigt. Bitte bestätigen Sie ihn und melden Sie den Versand bis <strong>{{ deadline|date:"d.m.Y, H:i" }} Uhr</strong>.</p>
+{% include "notifications/email/_button.html" with href=link label="Auftrag öffnen" %}
+<p style="margin:0;color:#6b6b6b;font-size:13px;">Bitte verwenden Sie diesen neuen Link. Der Link aus der ersten E-Mail gilt nicht mehr.</p>
+{% endblock %}

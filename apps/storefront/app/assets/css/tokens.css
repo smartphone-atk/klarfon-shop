@@ -1,0 +1,59 @@
+/* Design tokens, taken from the Klarfon website mockup (Figma prototype, measured
+   from its screens). Change values here, never in components. */
+:root {
+  /* Neutrals */
+  --color-bg: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-surface-strong: #ececec;
+  --color-text: #0a0a0a;
+  --color-muted: #6b6b6b;
+  --color-border: #e5e5e5;
+  --color-inverse-bg: #0a0a0a;
+  --color-inverse-text: #ffffff;
+  --color-inverse-muted: #a3a3a3;
+
+  /* Primary action: near-black buttons as in the mockup */
+  --color-accent: #0a0a0a;
+  --color-accent-text: #ffffff;
+  --color-link: #0a0a0a;
+  --color-ok: #12b76a;
+  --color-error: #c81e1e;
+
+  /* Klarfon quality grades (own assessment), also the four logo dashes */
+  --grade-5: #17a34a;
+  --grade-4: #c8800a;
+  --grade-3: #e00000;
+  --grade-2: #1e6fd8;
+  --grade-1: #6b6b6b;
+  --grade-5-soft: #effaf3;
+  --grade-4-soft: #fbf6ee;
+  --grade-3-soft: #fdf0f0;
+  --grade-2-soft: #eef4fd;
+  --grade-1-soft: #f5f5f5;
+
+  --font-body: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+  --leading-tight: 1.15;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(10 10 10 / 0.04);
+  --shadow-raised: 0 8px 24px rgb(10 10 10 / 0.08);
+
+  --content-width: 75rem;
+  --header-height: 5.25rem;
+}
