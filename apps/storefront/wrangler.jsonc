@@ -1,7 +1,7 @@
 // Cloudflare Workers (ADR 0032). Built with NITRO_PRESET=cloudflare_module; Nitro writes
 // the final config into .output and merges this file into it.
 {
-  "name": "klarfon",
+  "name": "klarfon-shop",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat"],
   "vars": {
@@ -11,7 +11,7 @@
     "NUXT_WIX_CLIENT_ID": "07feddaa-2da7-490b-b556-fdcf88424e7b",
     // No Django API here: legal and info pages show placeholders (ADR 0032).
     "NUXT_API_ORIGIN": "",
-    "NUXT_PUBLIC_SITE_URL": "https://klarfon.smartphoneatkberlin.workers.dev",
+    "NUXT_PUBLIC_SITE_URL": "https://klarfon-shop.smartphoneatkberlin.workers.dev",
     // A test address: keep it out of search engines.
     "NUXT_PUBLIC_INDEXABLE": "false"
   }
