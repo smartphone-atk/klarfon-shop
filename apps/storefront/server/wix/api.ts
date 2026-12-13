@@ -6,6 +6,7 @@
  */
 import * as categories from '@wix/auto_sdk_categories_categories'
 import * as currentCart from '@wix/auto_sdk_ecom_current-cart'
+import * as submissions from '@wix/auto_sdk_forms_submissions'
 import * as redirects from '@wix/auto_sdk_redirects_redirects'
 import * as productsV3 from '@wix/auto_sdk_stores_products-v-3'
 import { createClient, OAuthStrategy, type Tokens } from '@wix/sdk'
@@ -21,7 +22,7 @@ const PAGE_LIMIT = 100
 const MAX_PAGES = 50 // 5,000 products; far beyond what one process should hold
 const CATALOG_TTL_MS = 60_000
 
-const MODULES = { productsV3, categories, currentCart, redirects }
+const MODULES = { productsV3, categories, currentCart, redirects, submissions }
 
 function client(clientId: string, tokens?: Tokens) {
   return createClient({ modules: MODULES, auth: OAuthStrategy({ clientId, tokens }) })
@@ -135,6 +136,10 @@ export function wixApi(opts: {
       await visitor()
       const id = lineIdFor(await currentCart(), productId)
       if (id) await wix.currentCart.removeLineItemsFromCurrentCart([id])
+    },
+    async submitForm(formId, values) {
+      await visitor()
+      await wix.submissions.createSubmission({ formId, submissions: values })
     },
     async checkoutUrl(email) {
       await visitor()

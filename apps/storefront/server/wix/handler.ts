@@ -6,6 +6,7 @@
  */
 import { type Catalog } from './catalog.ts'
 import { toCartState, type WixCart } from './cart.ts'
+import { REPAIR_FORM_ID, repairNumber, repairSubmission } from './repair.ts'
 
 export const MAX_QTY = 20 // apps/api/cart/services.py
 // The legal pages every shop must have; their texts still come from our API.
@@ -20,6 +21,8 @@ export interface WixApi {
   setQty(productId: string, qty: number): Promise<void>
   removeLine(productId: string): Promise<void>
   checkoutUrl(email: string): Promise<string>
+  /** One submission to a Wix form (repair requests, ADR 0034). */
+  submitForm(formId: string, values: Record<string, string>): Promise<void>
 }
 
 export interface WixRequest {
@@ -115,6 +118,15 @@ export async function handleWix(req: WixRequest, api: WixApi): Promise<WixRespon
     const email = text((req.body as { email?: unknown } | undefined)?.email)
     if (!EMAIL.test(email) || email.length > 254) return invalid('Bitte eine gültige E-Mail-Adresse angeben.')
     return ok({ checkout_url: await api.checkoutUrl(email) })
+  }
+  if (path === '/api/v1/reparatur/' && method === 'POST') {
+    // Honeypot: bots fill the hidden field; they get a normal answer and nothing is sent.
+    if (text((req.body as { website?: unknown } | undefined)?.website)) return ok({ id: repairNumber() })
+    const id = repairNumber()
+    const res = repairSubmission(req.body, id)
+    if (!res.ok) return invalid(res.detail)
+    await api.submitForm(REPAIR_FORM_ID, res.values)
+    return ok({ id })
   }
   return null
 }

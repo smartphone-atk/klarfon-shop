@@ -20,6 +20,20 @@ if (part.value.slug !== slug) {
 }
 
 const firstDevice = computed(() => part.value?.devices[0])
+// Repair request with this part, device and repair type already chosen (ADR 0034).
+const REPAIR_KEYS: Record<string, string> = {
+  display: 'display', battery: 'akku', charging_port: 'ladebuchse', back_cover: 'rueckseite',
+  camera: 'kamera', speaker: 'audio', microphone: 'audio', buttons: 'tasten',
+}
+const repairLink = computed(() => ({
+  path: '/reparatur',
+  query: {
+    produkt: part.value?.title_de,
+    marke: firstDevice.value?.brand.slug,
+    modell: firstDevice.value?.slug,
+    art: REPAIR_KEYS[part.value?.part_type ?? ''],
+  },
+}))
 const breadcrumbs = computed(() => {
   const items: { label: string, to?: string }[] = [{ label: t('nav.home'), to: '/' }]
   const d = firstDevice.value
@@ -174,7 +188,7 @@ async function addToCart() {
             <p v-if="added" class="note" role="status">{{ t('part.added') }} <NuxtLink to="/warenkorb">{{ t('part.toCart') }}</NuxtLink></p>
             <p v-if="addError" class="note error" role="alert">{{ addError }}</p>
           </form>
-          <NuxtLink to="/reparatur" class="button button-secondary button-block">{{ t('part.repairLink') }}</NuxtLink>
+          <NuxtLink :to="repairLink" class="button button-secondary button-block">{{ t('part.repairLink') }}</NuxtLink>
 
           <ul class="benefits">
             <li><AppIcon name="check" :size="16" />{{ t('part.benefitShipping') }}</li>

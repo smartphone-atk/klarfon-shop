@@ -263,6 +263,7 @@ function fakeApi(): WixApi & { calls: string[] } {
     setQty: async (productId, qty) => { calls.push(`qty ${productId} ${qty}`) },
     removeLine: async (productId) => { calls.push(`remove ${productId}`) },
     checkoutUrl: async (email) => { calls.push(`checkout ${email}`); return 'https://pay.wix.example/x' },
+    submitForm: async (formId) => { calls.push(`form ${formId}`) },
   }
 }
 
